@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-22T11:40:32.988241+00:00",
+  "run_at_utc": "2026-12-22T19:22:22.876653+00:00",
   "watchlist": [
     {
       "symbol": "SPY",
@@ -7,16 +7,12 @@
       "category": "index",
       "is_watchlist": true,
       "asset_class": "equity",
-      "price": 731.48,
-      "day_change_pct": 0.02,
+      "price": 727.59,
+      "day_change_pct": -0.68,
       "52w_high": 779.08,
       "52w_low": 624.07,
-      "52w_range_position_pct": 69.3,
+      "52w_range_position_pct": 66.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 771.9
-        },
         {
           "t": "2026-08-17",
           "c": 768.25
@@ -372,6 +368,10 @@
         {
           "t": "2026-12-21",
           "c": 731.48
+        },
+        {
+          "t": "2026-12-22",
+          "c": 727.59
         }
       ],
       "ohlc": [
@@ -394,7 +394,7 @@
           "o": 445.6,
           "h": 449.04,
           "l": 434.7,
-          "c": 436.05
+          "c": 436.04
         },
         {
           "t": "2022-01-14",
@@ -770,7 +770,7 @@
         {
           "t": "2023-01-20",
           "o": 378.84,
-          "h": 380.5,
+          "h": 380.51,
           "l": 368.17,
           "c": 376.37
         },
@@ -1178,7 +1178,7 @@
           "o": 490.59,
           "h": 495.41,
           "l": 487.17,
-          "c": 494.99
+          "c": 494.98
         },
         {
           "t": "2024-03-08",
@@ -1304,7 +1304,7 @@
           "o": 529.96,
           "h": 539.11,
           "l": 526.94,
-          "c": 538.72
+          "c": 538.71
         },
         {
           "t": "2024-07-12",
@@ -1367,7 +1367,7 @@
           "o": 544.38,
           "h": 544.71,
           "l": 523.95,
-          "c": 524.84
+          "c": 524.85
         },
         {
           "t": "2024-09-13",
@@ -1434,7 +1434,7 @@
         },
         {
           "t": "2024-11-15",
-          "o": 584.37,
+          "o": 584.38,
           "h": 584.73,
           "l": 568.84,
           "c": 570.68
@@ -1466,13 +1466,6 @@
           "h": 592.77,
           "l": 586.64,
           "c": 588.66
-        },
-        {
-          "t": "2024-12-17",
-          "o": 588.64,
-          "h": 589.6,
-          "l": 587.38,
-          "c": 588.74
         },
         {
           "t": "2024-12-18",
@@ -1520,7 +1513,7 @@
           "t": "2024-12-27",
           "o": 584.12,
           "h": 584.36,
-          "l": 577.5,
+          "l": 577.49,
           "c": 581.65
         },
         {
@@ -2031,12 +2024,12 @@
           "t": "2025-04-15",
           "o": 529.14,
           "h": 532.63,
-          "l": 526.34,
+          "l": 526.33,
           "c": 527.12
         },
         {
           "t": "2025-04-16",
-          "o": 521.31,
+          "o": 521.3,
           "h": 527.39,
           "l": 510.14,
           "c": 515.4
@@ -2247,7 +2240,7 @@
         {
           "t": "2025-05-30",
           "o": 577.44,
-          "h": 579.6,
+          "h": 579.59,
           "l": 571.86,
           "c": 577.89
         },
@@ -2534,7 +2527,7 @@
         {
           "t": "2025-07-30",
           "o": 625.35,
-          "h": 627.08,
+          "h": 627.09,
           "l": 621.05,
           "c": 623.92
         },
@@ -3319,7 +3312,7 @@
           "t": "2026-01-08",
           "o": 681.26,
           "h": 683.04,
-          "l": 679.94,
+          "l": 679.95,
           "c": 681.94
         },
         {
@@ -3625,7 +3618,7 @@
         },
         {
           "t": "2026-03-13",
-          "o": 661.93,
+          "o": 661.92,
           "h": 664.96,
           "l": 654.1,
           "c": 655.02
@@ -3690,7 +3683,7 @@
           "t": "2026-03-26",
           "o": 646.67,
           "h": 649.43,
-          "l": 639.49,
+          "l": 639.48,
           "c": 639.75
         },
         {
@@ -4994,10 +4987,17 @@
           "h": 733.45,
           "l": 728.35,
           "c": 731.48
+        },
+        {
+          "t": "2026-12-22",
+          "o": 728.9,
+          "h": 728.94,
+          "l": 724.55,
+          "c": 727.59
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.02% on the session. Trading mid-range (69% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.68% on the session. Trading mid-range (67% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "QQQ",
@@ -5005,16 +5005,12 @@
       "category": "index",
       "is_watchlist": true,
       "asset_class": "equity",
-      "price": 677.99,
-      "day_change_pct": 0.11,
+      "price": 667.97,
+      "day_change_pct": -1.68,
       "52w_high": 761.53,
       "52w_low": 553.45,
-      "52w_range_position_pct": 59.9,
+      "52w_range_position_pct": 55.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 729.04
-        },
         {
           "t": "2026-08-17",
           "c": 727.84
@@ -5370,6 +5366,10 @@
         {
           "t": "2026-12-21",
           "c": 677.99
+        },
+        {
+          "t": "2026-12-22",
+          "c": 667.97
         }
       ],
       "ohlc": [
@@ -6466,13 +6466,6 @@
           "c": 524.3
         },
         {
-          "t": "2024-12-17",
-          "o": 530.06,
-          "h": 531.17,
-          "l": 527.86,
-          "c": 529.51
-        },
-        {
           "t": "2024-12-18",
           "o": 528.87,
           "h": 530.57,
@@ -6769,7 +6762,7 @@
         {
           "t": "2025-02-21",
           "o": 532.92,
-          "h": 532.93,
+          "h": 532.94,
           "l": 520.37,
           "c": 520.74
         },
@@ -8539,7 +8532,7 @@
         },
         {
           "t": "2026-02-25",
-          "o": 607.93,
+          "o": 607.94,
           "h": 613.67,
           "l": 607.87,
           "c": 613.52
@@ -8752,7 +8745,7 @@
           "o": 603.58,
           "h": 608.13,
           "l": 600.69,
-          "c": 607.83
+          "c": 607.82
         },
         {
           "t": "2026-04-10",
@@ -8988,7 +8981,7 @@
         {
           "t": "2026-05-28",
           "o": 726.9,
-          "h": 733.74,
+          "h": 733.75,
           "l": 723.59,
           "c": 732.75
         },
@@ -9992,10 +9985,17 @@
           "h": 681.6,
           "l": 672.93,
           "c": 677.99
+        },
+        {
+          "t": "2026-12-22",
+          "o": 670.19,
+          "h": 670.27,
+          "l": 663.36,
+          "c": 667.97
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.11% on the session. Trading mid-range (60% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 1.68% on the session. Trading mid-range (55% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "DIA",
@@ -10003,16 +10003,12 @@
       "category": "index",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 497.38,
-      "day_change_pct": -0.03,
+      "price": 496.48,
+      "day_change_pct": -0.27,
       "52w_high": 543.05,
       "52w_low": 445.61,
-      "52w_range_position_pct": 53.1,
+      "52w_range_position_pct": 52.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 533.17
-        },
         {
           "t": "2026-08-17",
           "c": 530.58
@@ -10368,6 +10364,10 @@
         {
           "t": "2026-12-21",
           "c": 497.38
+        },
+        {
+          "t": "2026-12-22",
+          "c": 496.48
         }
       ],
       "ohlc": [
@@ -10543,7 +10543,7 @@
           "t": "2022-06-10",
           "o": 306.43,
           "h": 307.5,
-          "l": 290.47,
+          "l": 290.48,
           "c": 290.52
         },
         {
@@ -10614,7 +10614,7 @@
           "o": 311.46,
           "h": 317.93,
           "l": 311.41,
-          "c": 312.93
+          "c": 312.92
         },
         {
           "t": "2022-08-26",
@@ -11333,7 +11333,7 @@
         {
           "t": "2024-08-09",
           "o": 372.24,
-          "h": 381.84,
+          "h": 381.85,
           "l": 370.71,
           "c": 380.55
         },
@@ -11462,13 +11462,6 @@
           "h": 433.77,
           "l": 424.71,
           "c": 425.14
-        },
-        {
-          "t": "2024-12-17",
-          "o": 422.06,
-          "h": 422.69,
-          "l": 420.36,
-          "c": 421.47
         },
         {
           "t": "2024-12-18",
@@ -11710,7 +11703,7 @@
         },
         {
           "t": "2025-02-10",
-          "o": 432.8,
+          "o": 432.79,
           "h": 433.23,
           "l": 430.15,
           "c": 431.79
@@ -11802,13 +11795,13 @@
         {
           "t": "2025-02-28",
           "o": 421.03,
-          "h": 426.64,
+          "h": 426.63,
           "l": 419.05,
           "c": 426.2
         },
         {
           "t": "2025-03-03",
-          "o": 427.34,
+          "o": 427.33,
           "h": 428.45,
           "l": 417.55,
           "c": 420.09
@@ -11965,7 +11958,7 @@
           "o": 405.58,
           "h": 412.67,
           "l": 405.4,
-          "c": 411.1
+          "c": 411.09
         },
         {
           "t": "2025-04-03",
@@ -12725,7 +12718,7 @@
         },
         {
           "t": "2025-09-09",
-          "o": 446.41,
+          "o": 446.42,
           "h": 448.95,
           "l": 445.69,
           "c": 448.42
@@ -12747,7 +12740,7 @@
         {
           "t": "2025-09-12",
           "o": 451.59,
-          "h": 452.02,
+          "h": 452.03,
           "l": 449.46,
           "c": 449.7
         },
@@ -14161,9 +14154,9 @@
         {
           "t": "2026-07-06",
           "o": 524.99,
-          "h": 526.35,
+          "h": 526.36,
           "l": 522.14,
-          "c": 526.35
+          "c": 526.36
         },
         {
           "t": "2026-07-07",
@@ -14252,7 +14245,7 @@
         {
           "t": "2026-07-23",
           "o": 511.59,
-          "h": 514.66,
+          "h": 514.67,
           "l": 511.24,
           "c": 512.77
         },
@@ -14990,10 +14983,17 @@
           "h": 498.57,
           "l": 495.8,
           "c": 497.38
+        },
+        {
+          "t": "2026-12-22",
+          "o": 497.93,
+          "h": 498.28,
+          "l": 495.15,
+          "c": 496.48
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.03% on the session. Trading mid-range (53% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.27% on the session. Trading mid-range (52% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "IWM",
@@ -15001,16 +15001,12 @@
       "category": "index",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 267.59,
-      "day_change_pct": -0.01,
+      "price": 265.84,
+      "day_change_pct": -0.79,
       "52w_high": 303.16,
       "52w_low": 236.54,
-      "52w_range_position_pct": 46.6,
+      "52w_range_position_pct": 44.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 303.07
-        },
         {
           "t": "2026-08-17",
           "c": 302.04
@@ -15366,6 +15362,10 @@
         {
           "t": "2026-12-21",
           "c": 267.59
+        },
+        {
+          "t": "2026-12-22",
+          "c": 265.84
         }
       ],
       "ohlc": [
@@ -15750,7 +15750,7 @@
         {
           "t": "2023-01-06",
           "o": 167.6,
-          "h": 169.61,
+          "h": 169.62,
           "l": 163.77,
           "c": 169.18
         },
@@ -16462,13 +16462,6 @@
           "c": 227.33
         },
         {
-          "t": "2024-12-17",
-          "o": 227.61,
-          "h": 228.36,
-          "l": 225.54,
-          "c": 226.04
-        },
-        {
           "t": "2024-12-18",
           "o": 227.19,
           "h": 228.01,
@@ -16716,7 +16709,7 @@
         {
           "t": "2025-02-11",
           "o": 220.15,
-          "h": 221.49,
+          "h": 221.5,
           "l": 219.92,
           "c": 220.79
         },
@@ -16729,7 +16722,7 @@
         },
         {
           "t": "2025-02-13",
-          "o": 220.15,
+          "o": 220.14,
           "h": 221.42,
           "l": 218.88,
           "c": 221.22
@@ -18502,7 +18495,7 @@
           "t": "2026-02-18",
           "o": 260.2,
           "h": 264.04,
-          "l": 259.03,
+          "l": 259.04,
           "c": 261.15
         },
         {
@@ -19988,10 +19981,17 @@
           "h": 268.35,
           "l": 265.83,
           "c": 267.59
+        },
+        {
+          "t": "2026-12-22",
+          "o": 266.96,
+          "h": 267.21,
+          "l": 264.78,
+          "c": 265.84
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.01% on the session. Trading mid-range (47% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.79% on the session. Trading mid-range (44% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "VTI",
@@ -19999,16 +19999,12 @@
       "category": "index",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 361.91,
-      "day_change_pct": 0.11,
+      "price": 358.71,
+      "day_change_pct": -0.77,
       "52w_high": 384.15,
       "52w_low": 308.73,
-      "52w_range_position_pct": 70.5,
+      "52w_range_position_pct": 66.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 382.88
-        },
         {
           "t": "2026-08-17",
           "c": 381.17
@@ -20364,6 +20360,10 @@
         {
           "t": "2026-12-21",
           "c": 361.91
+        },
+        {
+          "t": "2026-12-22",
+          "c": 358.71
         }
       ],
       "ohlc": [
@@ -20505,7 +20505,7 @@
           "o": 194.54,
           "h": 202.77,
           "l": 190.75,
-          "c": 193.42
+          "c": 193.41
         },
         {
           "t": "2022-05-13",
@@ -21460,13 +21460,6 @@
           "c": 292.86
         },
         {
-          "t": "2024-12-17",
-          "o": 292.89,
-          "h": 293.1,
-          "l": 291.95,
-          "c": 292.59
-        },
-        {
           "t": "2024-12-18",
           "o": 292.69,
           "h": 293.44,
@@ -21484,7 +21477,7 @@
           "t": "2024-12-20",
           "o": 281.8,
           "h": 288.74,
-          "l": 281.31,
+          "l": 281.32,
           "c": 286.36
         },
         {
@@ -24986,10 +24979,17 @@
           "h": 362.77,
           "l": 360.37,
           "c": 361.91
+        },
+        {
+          "t": "2026-12-22",
+          "o": 359.62,
+          "h": 359.74,
+          "l": 357.23,
+          "c": 358.71
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.11% on the session. Trading mid-range (70% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.77% on the session. Trading mid-range (66% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "EFA",
@@ -24997,16 +24997,12 @@
       "category": "index",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 98.63,
-      "day_change_pct": -0.0,
+      "price": 98.97,
+      "day_change_pct": 0.35,
       "52w_high": 108.22,
       "52w_low": 91.07,
-      "52w_range_position_pct": 44.1,
+      "52w_range_position_pct": 46.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 107.97
-        },
         {
           "t": "2026-08-17",
           "c": 107.78
@@ -25362,6 +25358,10 @@
         {
           "t": "2026-12-21",
           "c": 98.63
+        },
+        {
+          "t": "2026-12-22",
+          "c": 98.97
         }
       ],
       "ohlc": [
@@ -26456,13 +26456,6 @@
           "h": 75.14,
           "l": 73.32,
           "c": 73.52
-        },
-        {
-          "t": "2024-12-17",
-          "o": 73.14,
-          "h": 73.4,
-          "l": 73.08,
-          "c": 73.16
         },
         {
           "t": "2024-12-18",
@@ -29984,10 +29977,17 @@
           "h": 98.7,
           "l": 98.11,
           "c": 98.63
+        },
+        {
+          "t": "2026-12-22",
+          "o": 98.68,
+          "h": 99.07,
+          "l": 98.65,
+          "c": 98.97
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.00% on the session. Trading mid-range (44% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.35% on the session. Trading mid-range (46% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "NVDA",
@@ -29995,16 +29995,12 @@
       "category": "tech",
       "is_watchlist": true,
       "asset_class": "equity",
-      "price": 141.44,
-      "day_change_pct": 0.29,
+      "price": 135.44,
+      "day_change_pct": -4.75,
       "52w_high": 242.98,
       "52w_low": 118.25,
-      "52w_range_position_pct": 18.6,
+      "52w_range_position_pct": 13.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 224.55
-        },
         {
           "t": "2026-08-17",
           "c": 224.4
@@ -30360,6 +30356,10 @@
         {
           "t": "2026-12-21",
           "c": 141.44
+        },
+        {
+          "t": "2026-12-22",
+          "c": 135.44
         }
       ],
       "ohlc": [
@@ -31454,13 +31454,6 @@
           "h": 141.22,
           "l": 131.98,
           "c": 133.69
-        },
-        {
-          "t": "2024-12-17",
-          "o": 128.55,
-          "h": 131.04,
-          "l": 126.33,
-          "c": 129.84
         },
         {
           "t": "2024-12-18",
@@ -33433,7 +33426,7 @@
           "t": "2026-02-04",
           "o": 178.76,
           "h": 178.87,
-          "l": 171.24,
+          "l": 171.23,
           "c": 173.51
         },
         {
@@ -33650,7 +33643,7 @@
           "t": "2026-03-20",
           "o": 177.31,
           "h": 177.57,
-          "l": 171.05,
+          "l": 171.06,
           "c": 172.03
         },
         {
@@ -33903,7 +33896,7 @@
           "o": 217.7,
           "h": 222.88,
           "l": 214.09,
-          "c": 219.92
+          "c": 219.93
         },
         {
           "t": "2026-05-13",
@@ -34982,10 +34975,17 @@
           "h": 145.93,
           "l": 140.19,
           "c": 141.44
+        },
+        {
+          "t": "2026-12-22",
+          "o": 134.91,
+          "h": 136.45,
+          "l": 133.89,
+          "c": 135.44
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.29% on the session. Trading mid-range (19% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 4.75% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "AAPL",
@@ -34993,16 +34993,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 342.01,
-      "day_change_pct": -0.14,
+      "price": 341.52,
+      "day_change_pct": -0.31,
       "52w_high": 360.83,
       "52w_low": 242.57,
-      "52w_range_position_pct": 84.1,
+      "52w_range_position_pct": 83.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 305.7
-        },
         {
           "t": "2026-08-17",
           "c": 305.36
@@ -35358,6 +35354,10 @@
         {
           "t": "2026-12-21",
           "c": 342.01
+        },
+        {
+          "t": "2026-12-22",
+          "c": 341.52
         }
       ],
       "ohlc": [
@@ -35503,7 +35503,7 @@
         },
         {
           "t": "2022-05-13",
-          "o": 151.63,
+          "o": 151.64,
           "h": 153.41,
           "l": 135.85,
           "c": 143.98
@@ -35622,7 +35622,7 @@
         },
         {
           "t": "2022-09-09",
-          "o": 153.35,
+          "o": 153.36,
           "h": 154.68,
           "l": 149.64,
           "c": 154.24
@@ -36454,13 +36454,6 @@
           "c": 246.16
         },
         {
-          "t": "2024-12-17",
-          "o": 248.09,
-          "h": 251.81,
-          "l": 247.79,
-          "c": 251.46
-        },
-        {
           "t": "2024-12-18",
           "o": 250.15,
           "h": 252.26,
@@ -36933,7 +36926,7 @@
           "t": "2025-03-28",
           "o": 220.15,
           "h": 222.27,
-          "l": 216.19,
+          "l": 216.18,
           "c": 216.4
         },
         {
@@ -38215,7 +38208,7 @@
           "o": 272.66,
           "h": 272.68,
           "l": 266.02,
-          "c": 271.24
+          "c": 271.25
         },
         {
           "t": "2025-12-19",
@@ -38242,7 +38235,7 @@
           "t": "2025-12-24",
           "o": 271.39,
           "h": 274.47,
-          "l": 271.26,
+          "l": 271.25,
           "c": 272.86
         },
         {
@@ -39980,10 +39973,17 @@
           "h": 342.59,
           "l": 336.0,
           "c": 342.01
+        },
+        {
+          "t": "2026-12-22",
+          "o": 345.02,
+          "h": 345.6,
+          "l": 340.72,
+          "c": 341.52
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.14% on the session. Trading mid-range (84% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.31% on the session. Trading mid-range (84% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "MSFT",
@@ -39991,16 +39991,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 458.76,
-      "day_change_pct": -0.36,
+      "price": 457.76,
+      "day_change_pct": -0.75,
       "52w_high": 558.07,
       "52w_low": 347.87,
-      "52w_range_position_pct": 52.8,
+      "52w_range_position_pct": 52.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 493.52
-        },
         {
           "t": "2026-08-17",
           "c": 478.52
@@ -40356,6 +40352,10 @@
         {
           "t": "2026-12-21",
           "c": 458.76
+        },
+        {
+          "t": "2026-12-22",
+          "c": 457.76
         }
       ],
       "ohlc": [
@@ -41452,13 +41452,6 @@
           "c": 440.35
         },
         {
-          "t": "2024-12-17",
-          "o": 444.03,
-          "h": 448.24,
-          "l": 442.61,
-          "c": 447.42
-        },
-        {
           "t": "2024-12-18",
           "o": 444.33,
           "h": 445.64,
@@ -42021,7 +42014,7 @@
         {
           "t": "2025-04-16",
           "o": 375.53,
-          "h": 376.46,
+          "h": 376.45,
           "l": 363.03,
           "c": 366.59
         },
@@ -42338,7 +42331,7 @@
           "o": 472.62,
           "h": 482.04,
           "l": 466.98,
-          "c": 480.32
+          "c": 480.31
         },
         {
           "t": "2025-06-24",
@@ -42828,7 +42821,7 @@
           "o": 509.61,
           "h": 515.27,
           "l": 506.54,
-          "c": 514.48
+          "c": 514.47
         },
         {
           "t": "2025-10-02",
@@ -42946,7 +42939,7 @@
           "t": "2025-10-24",
           "o": 517.52,
           "h": 520.06,
-          "l": 515.47,
+          "l": 515.46,
           "c": 518.34
         },
         {
@@ -42968,7 +42961,7 @@
           "o": 539.45,
           "h": 540.77,
           "l": 531.32,
-          "c": 536.09
+          "c": 536.1
         },
         {
           "t": "2025-10-30",
@@ -44978,10 +44971,17 @@
           "h": 465.74,
           "l": 458.32,
           "c": 458.76
+        },
+        {
+          "t": "2026-12-22",
+          "o": 460.49,
+          "h": 462.65,
+          "l": 455.35,
+          "c": 457.76
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.36% on the session. Trading mid-range (53% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.75% on the session. Trading mid-range (52% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "GOOGL",
@@ -44989,16 +44989,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 290.16,
-      "day_change_pct": -0.19,
+      "price": 289.36,
+      "day_change_pct": -0.89,
       "52w_high": 407.79,
       "52w_low": 259.0,
-      "52w_range_position_pct": 20.9,
+      "52w_range_position_pct": 20.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 345.41
-        },
         {
           "t": "2026-08-17",
           "c": 343.51
@@ -45354,6 +45350,10 @@
         {
           "t": "2026-12-21",
           "c": 290.16
+        },
+        {
+          "t": "2026-12-22",
+          "c": 289.36
         }
       ],
       "ohlc": [
@@ -45422,7 +45422,7 @@
         },
         {
           "t": "2022-02-25",
-          "o": 128.51,
+          "o": 128.52,
           "h": 133.89,
           "l": 123.68,
           "c": 133.09
@@ -46201,7 +46201,7 @@
           "t": "2024-04-12",
           "o": 151.22,
           "h": 158.59,
-          "l": 151.06,
+          "l": 151.05,
           "c": 156.12
         },
         {
@@ -46304,7 +46304,7 @@
         },
         {
           "t": "2024-07-26",
-          "o": 178.96,
+          "o": 178.95,
           "h": 181.95,
           "l": 162.57,
           "c": 165.49
@@ -46418,7 +46418,7 @@
           "t": "2024-11-15",
           "o": 177.2,
           "h": 181.08,
-          "l": 169.9,
+          "l": 169.89,
           "c": 171.16
         },
         {
@@ -46448,13 +46448,6 @@
           "h": 194.32,
           "l": 172.5,
           "c": 188.57
-        },
-        {
-          "t": "2024-12-17",
-          "o": 195.95,
-          "h": 200.09,
-          "l": 193.69,
-          "c": 194.13
         },
         {
           "t": "2024-12-18",
@@ -46794,7 +46787,7 @@
         },
         {
           "t": "2025-03-03",
-          "o": 170.8,
+          "o": 170.79,
           "h": 172.23,
           "l": 164.83,
           "c": 165.91
@@ -47214,7 +47207,7 @@
         },
         {
           "t": "2025-05-28",
-          "o": 172.21,
+          "o": 172.22,
           "h": 174.31,
           "l": 170.97,
           "c": 171.42
@@ -49976,10 +49969,17 @@
           "h": 296.69,
           "l": 288.48,
           "c": 290.16
+        },
+        {
+          "t": "2026-12-22",
+          "o": 287.64,
+          "h": 290.17,
+          "l": 286.72,
+          "c": 289.36
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.19% on the session. Trading mid-range (21% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.89% on the session. Trading mid-range (20% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "META",
@@ -49987,16 +49987,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 722.49,
-      "day_change_pct": -0.12,
+      "price": 733.11,
+      "day_change_pct": 1.08,
       "52w_high": 779.22,
       "52w_low": 518.97,
-      "52w_range_position_pct": 78.2,
+      "52w_range_position_pct": 82.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 588.93
-        },
         {
           "t": "2026-08-17",
           "c": 568.09
@@ -50352,6 +50348,10 @@
         {
           "t": "2026-12-21",
           "c": 722.49
+        },
+        {
+          "t": "2026-12-22",
+          "c": 733.11
         }
       ],
       "ohlc": [
@@ -51382,7 +51382,7 @@
           "o": 593.87,
           "h": 598.57,
           "l": 577.39,
-          "c": 585.67
+          "c": 585.66
         },
         {
           "t": "2024-10-18",
@@ -51446,13 +51446,6 @@
           "h": 633.76,
           "l": 601.77,
           "c": 615.84
-        },
-        {
-          "t": "2024-12-17",
-          "o": 622.12,
-          "h": 628.28,
-          "l": 612.56,
-          "c": 615.44
         },
         {
           "t": "2024-12-18",
@@ -52355,7 +52348,7 @@
           "o": 710.92,
           "h": 724.71,
           "l": 707.63,
-          "c": 722.59
+          "c": 722.6
         },
         {
           "t": "2025-06-27",
@@ -52634,7 +52627,7 @@
           "t": "2025-08-22",
           "o": 735.67,
           "h": 753.26,
-          "l": 730.86,
+          "l": 730.85,
           "c": 751.16
         },
         {
@@ -52856,14 +52849,14 @@
         },
         {
           "t": "2025-10-08",
-          "o": 710.5,
+          "o": 710.49,
           "h": 716.67,
           "l": 704.88,
           "c": 714.87
         },
         {
           "t": "2025-10-09",
-          "o": 715.31,
+          "o": 715.3,
           "h": 730.47,
           "l": 709.49,
           "c": 730.47
@@ -52934,7 +52927,7 @@
         {
           "t": "2025-10-23",
           "o": 731.66,
-          "h": 739.33,
+          "h": 739.34,
           "l": 730.06,
           "c": 730.96
         },
@@ -52998,7 +52991,7 @@
           "t": "2025-11-05",
           "o": 629.69,
           "h": 639.57,
-          "l": 623.95,
+          "l": 623.94,
           "c": 633.32
         },
         {
@@ -53013,7 +53006,7 @@
           "o": 613.94,
           "h": 619.55,
           "l": 598.71,
-          "c": 619.14
+          "c": 619.13
         },
         {
           "t": "2025-11-10",
@@ -54974,10 +54967,17 @@
           "h": 735.88,
           "l": 721.45,
           "c": 722.49
+        },
+        {
+          "t": "2026-12-22",
+          "o": 730.04,
+          "h": 735.86,
+          "l": 725.08,
+          "c": 733.11
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.12% on the session. Trading mid-range (78% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.08% on the session. Trading mid-range (82% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "AMZN",
@@ -54985,16 +54985,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 269.62,
-      "day_change_pct": 0.19,
+      "price": 271.89,
+      "day_change_pct": 0.74,
       "52w_high": 287.2,
       "52w_low": 196.0,
-      "52w_range_position_pct": 80.7,
+      "52w_range_position_pct": 83.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 262.65
-        },
         {
           "t": "2026-08-17",
           "c": 261.31
@@ -55350,6 +55346,10 @@
         {
           "t": "2026-12-21",
           "c": 269.62
+        },
+        {
+          "t": "2026-12-22",
+          "c": 271.89
         }
       ],
       "ohlc": [
@@ -56444,13 +56444,6 @@
           "h": 231.2,
           "l": 224.2,
           "c": 227.46
-        },
-        {
-          "t": "2024-12-17",
-          "o": 232.39,
-          "h": 232.73,
-          "l": 227.85,
-          "c": 231.15
         },
         {
           "t": "2024-12-18",
@@ -59972,10 +59965,17 @@
           "h": 270.2,
           "l": 267.03,
           "c": 269.62
+        },
+        {
+          "t": "2026-12-22",
+          "o": 270.61,
+          "h": 272.33,
+          "l": 269.88,
+          "c": 271.89
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.19% on the session. Trading mid-range (81% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.74% on the session. Trading mid-range (83% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "TSLA",
@@ -59983,16 +59983,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 391.54,
-      "day_change_pct": -0.14,
+      "price": 392.52,
+      "day_change_pct": -0.19,
       "52w_high": 498.83,
       "52w_low": 297.38,
-      "52w_range_position_pct": 46.7,
+      "52w_range_position_pct": 47.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 342.27
-        },
         {
           "t": "2026-08-17",
           "c": 339.3
@@ -60348,6 +60344,10 @@
         {
           "t": "2026-12-21",
           "c": 391.54
+        },
+        {
+          "t": "2026-12-22",
+          "c": 392.52
         }
       ],
       "ohlc": [
@@ -61442,13 +61442,6 @@
           "h": 436.3,
           "l": 378.01,
           "c": 436.23
-        },
-        {
-          "t": "2024-12-17",
-          "o": 475.9,
-          "h": 483.99,
-          "l": 457.51,
-          "c": 479.86
         },
         {
           "t": "2024-12-18",
@@ -64970,10 +64963,17 @@
           "h": 406.2,
           "l": 391.31,
           "c": 391.54
+        },
+        {
+          "t": "2026-12-22",
+          "o": 387.3,
+          "h": 392.84,
+          "l": 382.68,
+          "c": 392.52
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.14% on the session. Trading mid-range (47% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.19% on the session. Trading mid-range (47% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "AVGO",
@@ -64981,16 +64981,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 399.79,
-      "day_change_pct": 0.96,
+      "price": 387.86,
+      "day_change_pct": -2.5,
       "52w_high": 492.41,
       "52w_low": 277.49,
-      "52w_range_position_pct": 56.9,
+      "52w_range_position_pct": 51.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 391.55
-        },
         {
           "t": "2026-08-17",
           "c": 391.0
@@ -65346,6 +65342,10 @@
         {
           "t": "2026-12-21",
           "c": 399.79
+        },
+        {
+          "t": "2026-12-22",
+          "c": 387.84
         }
       ],
       "ohlc": [
@@ -65891,7 +65891,7 @@
         {
           "t": "2023-06-16",
           "o": 77.54,
-          "h": 85.08,
+          "h": 85.07,
           "l": 77.54,
           "c": 82.99
         },
@@ -66440,13 +66440,6 @@
           "h": 224.39,
           "l": 166.53,
           "c": 220.57
-        },
-        {
-          "t": "2024-12-17",
-          "o": 236.12,
-          "h": 237.9,
-          "l": 229.4,
-          "c": 235.71
         },
         {
           "t": "2024-12-18",
@@ -68861,7 +68854,7 @@
           "o": 433.28,
           "h": 435.39,
           "l": 415.6,
-          "c": 423.22
+          "c": 423.21
         },
         {
           "t": "2026-05-07",
@@ -69968,10 +69961,17 @@
           "h": 403.0,
           "l": 389.83,
           "c": 399.79
+        },
+        {
+          "t": "2026-12-22",
+          "o": 384.85,
+          "h": 388.06,
+          "l": 378.66,
+          "c": 387.84
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.96% on the session. Trading mid-range (57% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 2.50% on the session. Trading mid-range (51% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "AMD",
@@ -69979,16 +69979,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 504.94,
-      "day_change_pct": 1.11,
+      "price": 473.89,
+      "day_change_pct": -5.73,
       "52w_high": 658.52,
       "52w_low": 188.22,
-      "52w_range_position_pct": 67.3,
+      "52w_range_position_pct": 60.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 514.39
-        },
         {
           "t": "2026-08-17",
           "c": 506.0
@@ -70344,6 +70340,10 @@
         {
           "t": "2026-12-21",
           "c": 504.94
+        },
+        {
+          "t": "2026-12-22",
+          "c": 473.89
         }
       ],
       "ohlc": [
@@ -71438,13 +71438,6 @@
           "h": 135.77,
           "l": 124.77,
           "c": 126.91
-        },
-        {
-          "t": "2024-12-17",
-          "o": 124.45,
-          "h": 127.08,
-          "l": 123.15,
-          "c": 125.02
         },
         {
           "t": "2024-12-18",
@@ -74966,10 +74959,17 @@
           "h": 514.3,
           "l": 494.18,
           "c": 504.94
+        },
+        {
+          "t": "2026-12-22",
+          "o": 479.3,
+          "h": 479.75,
+          "l": 463.02,
+          "c": 473.89
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 1.11% on the session. Trading mid-range (67% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 5.73% on the session. Trading mid-range (61% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "CRM",
@@ -74977,16 +74977,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 155.35,
-      "day_change_pct": -0.18,
+      "price": 154.41,
+      "day_change_pct": -0.9,
       "52w_high": 267.05,
       "52w_low": 145.65,
-      "52w_range_position_pct": 8.0,
+      "52w_range_position_pct": 7.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 195.32
-        },
         {
           "t": "2026-08-17",
           "c": 190.1
@@ -75342,6 +75338,10 @@
         {
           "t": "2026-12-21",
           "c": 155.35
+        },
+        {
+          "t": "2026-12-22",
+          "c": 154.41
         }
       ],
       "ohlc": [
@@ -75749,7 +75749,7 @@
           "o": 153.97,
           "h": 163.65,
           "l": 146.6,
-          "c": 160.99
+          "c": 160.98
         },
         {
           "t": "2023-02-03",
@@ -76281,7 +76281,7 @@
           "o": 256.1,
           "h": 257.53,
           "l": 241.51,
-          "c": 249.23
+          "c": 249.22
         },
         {
           "t": "2024-07-19",
@@ -76436,13 +76436,6 @@
           "h": 358.55,
           "l": 341.47,
           "c": 348.24
-        },
-        {
-          "t": "2024-12-17",
-          "o": 350.78,
-          "h": 351.11,
-          "l": 343.13,
-          "c": 344.95
         },
         {
           "t": "2024-12-18",
@@ -79964,10 +79957,17 @@
           "h": 160.8,
           "l": 155.0,
           "c": 155.35
+        },
+        {
+          "t": "2026-12-22",
+          "o": 155.46,
+          "h": 156.44,
+          "l": 152.72,
+          "c": 154.41
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.18% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 0.90% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "ORCL",
@@ -79975,16 +79975,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 120.98,
-      "day_change_pct": 0.12,
+      "price": 117.64,
+      "day_change_pct": -3.17,
       "52w_high": 248.46,
       "52w_low": 92.27,
-      "52w_range_position_pct": 18.4,
+      "52w_range_position_pct": 16.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 149.97
-        },
         {
           "t": "2026-08-17",
           "c": 146.11
@@ -80340,6 +80336,10 @@
         {
           "t": "2026-12-21",
           "c": 120.98
+        },
+        {
+          "t": "2026-12-22",
+          "c": 117.64
         }
       ],
       "ohlc": [
@@ -81436,13 +81436,6 @@
           "c": 169.42
         },
         {
-          "t": "2024-12-17",
-          "o": 166.84,
-          "h": 169.02,
-          "l": 165.39,
-          "c": 165.82
-        },
-        {
           "t": "2024-12-18",
           "o": 165.53,
           "h": 167.31,
@@ -81521,7 +81514,7 @@
         },
         {
           "t": "2025-01-06",
-          "o": 163.48,
+          "o": 163.47,
           "h": 164.2,
           "l": 161.4,
           "c": 161.89
@@ -81950,7 +81943,7 @@
           "t": "2025-04-04",
           "o": 130.18,
           "h": 131.07,
-          "l": 124.34,
+          "l": 124.35,
           "c": 125.64
         },
         {
@@ -83280,7 +83273,7 @@
           "t": "2026-01-07",
           "o": 192.72,
           "h": 193.09,
-          "l": 189.46,
+          "l": 189.47,
           "c": 190.29
         },
         {
@@ -84962,10 +84955,17 @@
           "h": 126.0,
           "l": 120.58,
           "c": 120.98
+        },
+        {
+          "t": "2026-12-22",
+          "o": 117.75,
+          "h": 118.85,
+          "l": 116.13,
+          "c": 117.64
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.12% on the session. Trading mid-range (18% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 3.17% on the session. Trading mid-range (16% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "NFLX",
@@ -84973,16 +84973,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 63.07,
-      "day_change_pct": -0.25,
+      "price": 63.27,
+      "day_change_pct": 0.06,
       "52w_high": 108.95,
       "52w_low": 56.56,
-      "52w_range_position_pct": 12.4,
+      "52w_range_position_pct": 12.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 78.16
-        },
         {
           "t": "2026-08-17",
           "c": 76.02
@@ -85338,6 +85334,10 @@
         {
           "t": "2026-12-21",
           "c": 63.07
+        },
+        {
+          "t": "2026-12-22",
+          "c": 63.27
         }
       ],
       "ohlc": [
@@ -86432,13 +86432,6 @@
           "h": 94.18,
           "l": 90.26,
           "c": 91.89
-        },
-        {
-          "t": "2024-12-17",
-          "o": 92.15,
-          "h": 92.85,
-          "l": 91.64,
-          "c": 91.91
         },
         {
           "t": "2024-12-18",
@@ -89960,10 +89953,17 @@
           "h": 63.28,
           "l": 61.28,
           "c": 63.07
+        },
+        {
+          "t": "2026-12-22",
+          "o": 63.38,
+          "h": 64.24,
+          "l": 62.91,
+          "c": 63.27
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.25% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Flat 0.06% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "INTC",
@@ -89971,16 +89971,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 59.2,
-      "day_change_pct": 1.27,
+      "price": 56.69,
+      "day_change_pct": -3.74,
       "52w_high": 142.35,
       "52w_low": 34.95,
-      "52w_range_position_pct": 22.6,
+      "52w_range_position_pct": 20.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 102.5
-        },
         {
           "t": "2026-08-17",
           "c": 103.49
@@ -90336,6 +90332,10 @@
         {
           "t": "2026-12-21",
           "c": 59.2
+        },
+        {
+          "t": "2026-12-22",
+          "c": 56.69
         }
       ],
       "ohlc": [
@@ -91430,13 +91430,6 @@
           "h": 21.06,
           "l": 19.87,
           "c": 20.34
-        },
-        {
-          "t": "2024-12-17",
-          "o": 20.64,
-          "h": 20.77,
-          "l": 20.29,
-          "c": 20.44
         },
         {
           "t": "2024-12-18",
@@ -94958,10 +94951,17 @@
           "h": 59.32,
           "l": 56.35,
           "c": 59.2
+        },
+        {
+          "t": "2026-12-22",
+          "o": 57.31,
+          "h": 57.31,
+          "l": 55.44,
+          "c": 56.69
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 1.27% on the session. Trading mid-range (23% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 3.74% on the session. Trading mid-range (20% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "IBM",
@@ -94969,16 +94969,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 281.44,
-      "day_change_pct": -0.38,
+      "price": 281.27,
+      "day_change_pct": -0.59,
       "52w_high": 327.83,
       "52w_low": 196.41,
-      "52w_range_position_pct": 64.7,
+      "52w_range_position_pct": 64.6,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 232.71
-        },
         {
           "t": "2026-08-17",
           "c": 227.28
@@ -95334,6 +95330,10 @@
         {
           "t": "2026-12-21",
           "c": 281.44
+        },
+        {
+          "t": "2026-12-22",
+          "c": 281.27
         }
       ],
       "ohlc": [
@@ -95920,7 +95920,7 @@
         },
         {
           "t": "2023-07-28",
-          "o": 124.73,
+          "o": 124.74,
           "h": 128.85,
           "l": 124.22,
           "c": 128.4
@@ -96428,13 +96428,6 @@
           "h": 227.09,
           "l": 216.13,
           "c": 219.0
-        },
-        {
-          "t": "2024-12-17",
-          "o": 217.49,
-          "h": 218.41,
-          "l": 215.96,
-          "c": 217.24
         },
         {
           "t": "2024-12-18",
@@ -99956,10 +99949,17 @@
           "h": 284.37,
           "l": 279.82,
           "c": 281.44
+        },
+        {
+          "t": "2026-12-22",
+          "o": 280.0,
+          "h": 284.29,
+          "l": 279.01,
+          "c": 281.27
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.38% on the session. Trading mid-range (65% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.59% on the session. Trading mid-range (65% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "PLTR",
@@ -99967,16 +99967,12 @@
       "category": "tech",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 207.04,
-      "day_change_pct": 0.63,
+      "price": 205.26,
+      "day_change_pct": -0.81,
       "52w_high": 212.94,
       "52w_low": 106.37,
-      "52w_range_position_pct": 94.5,
+      "52w_range_position_pct": 92.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 174.04
-        },
         {
           "t": "2026-08-17",
           "c": 172.55
@@ -100332,6 +100328,10 @@
         {
           "t": "2026-12-21",
           "c": 207.04
+        },
+        {
+          "t": "2026-12-22",
+          "c": 205.26
         }
       ],
       "ohlc": [
@@ -101426,13 +101426,6 @@
           "h": 80.91,
           "l": 68.07,
           "c": 76.07
-        },
-        {
-          "t": "2024-12-17",
-          "o": 73.28,
-          "h": 75.32,
-          "l": 71.7,
-          "c": 74.39
         },
         {
           "t": "2024-12-18",
@@ -104954,10 +104947,17 @@
           "h": 210.97,
           "l": 204.71,
           "c": 207.04
+        },
+        {
+          "t": "2026-12-22",
+          "o": 203.96,
+          "h": 206.24,
+          "l": 202.0,
+          "c": 205.26
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.63% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
+      "addie_commentary": "Down 0.81% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
     },
     {
       "symbol": "BABA",
@@ -104965,16 +104965,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 84.72,
-      "day_change_pct": -0.15,
+      "price": 84.33,
+      "day_change_pct": -0.78,
       "52w_high": 179.45,
       "52w_low": 80.96,
-      "52w_range_position_pct": 3.8,
+      "52w_range_position_pct": 3.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 123.81
-        },
         {
           "t": "2026-08-17",
           "c": 124.71
@@ -105330,6 +105326,10 @@
         {
           "t": "2026-12-21",
           "c": 84.72
+        },
+        {
+          "t": "2026-12-22",
+          "c": 84.33
         }
       ],
       "ohlc": [
@@ -106424,13 +106424,6 @@
           "h": 91.71,
           "l": 85.01,
           "c": 85.57
-        },
-        {
-          "t": "2024-12-17",
-          "o": 83.31,
-          "h": 85.36,
-          "l": 83.22,
-          "c": 84.92
         },
         {
           "t": "2024-12-18",
@@ -109952,10 +109945,17 @@
           "h": 86.12,
           "l": 84.7,
           "c": 84.72
+        },
+        {
+          "t": "2026-12-22",
+          "o": 83.03,
+          "h": 84.4,
+          "l": 82.74,
+          "c": 84.33
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.15% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 0.78% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "PDD",
@@ -109963,16 +109963,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 87.74,
-      "day_change_pct": 0.15,
+      "price": 89.18,
+      "day_change_pct": 1.56,
       "52w_high": 125.36,
       "52w_low": 71.94,
-      "52w_range_position_pct": 29.6,
+      "52w_range_position_pct": 32.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 84.79
-        },
         {
           "t": "2026-08-17",
           "c": 86.94
@@ -110328,6 +110324,10 @@
         {
           "t": "2026-12-21",
           "c": 87.74
+        },
+        {
+          "t": "2026-12-22",
+          "c": 89.18
         }
       ],
       "ohlc": [
@@ -111422,13 +111422,6 @@
           "h": 113.92,
           "l": 99.2,
           "c": 102.27
-        },
-        {
-          "t": "2024-12-17",
-          "o": 100.07,
-          "h": 103.08,
-          "l": 99.9,
-          "c": 102.42
         },
         {
           "t": "2024-12-18",
@@ -114950,10 +114943,17 @@
           "h": 88.96,
           "l": 87.35,
           "c": 87.74
+        },
+        {
+          "t": "2026-12-22",
+          "o": 87.6,
+          "h": 89.9,
+          "l": 87.28,
+          "c": 89.18
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.15% on the session. Trading mid-range (30% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.56% on the session. Trading mid-range (32% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "JD",
@@ -114961,16 +114961,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 26.25,
-      "day_change_pct": -0.23,
+      "price": 26.83,
+      "day_change_pct": 1.92,
       "52w_high": 34.3,
       "52w_low": 23.66,
-      "52w_range_position_pct": 24.3,
+      "52w_range_position_pct": 29.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 29.06
-        },
         {
           "t": "2026-08-17",
           "c": 28.5
@@ -115326,6 +115322,10 @@
         {
           "t": "2026-12-21",
           "c": 26.25
+        },
+        {
+          "t": "2026-12-22",
+          "c": 26.83
         }
       ],
       "ohlc": [
@@ -116420,13 +116420,6 @@
           "h": 40.08,
           "l": 34.62,
           "c": 34.98
-        },
-        {
-          "t": "2024-12-17",
-          "o": 34.35,
-          "h": 35.19,
-          "l": 34.21,
-          "c": 34.96
         },
         {
           "t": "2024-12-18",
@@ -119948,10 +119941,17 @@
           "h": 26.72,
           "l": 26.25,
           "c": 26.25
+        },
+        {
+          "t": "2026-12-22",
+          "o": 26.3,
+          "h": 26.85,
+          "l": 26.29,
+          "c": 26.83
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.23% on the session. Trading mid-range (24% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.92% on the session. Trading mid-range (30% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "NIO",
@@ -119959,16 +119959,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 2.75,
-      "day_change_pct": -0.36,
+      "price": 2.73,
+      "day_change_pct": -1.13,
       "52w_high": 7.0,
       "52w_low": 2.25,
-      "52w_range_position_pct": 10.5,
+      "52w_range_position_pct": 10.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 4.52
-        },
         {
           "t": "2026-08-17",
           "c": 4.6
@@ -120324,6 +120320,10 @@
         {
           "t": "2026-12-21",
           "c": 2.75
+        },
+        {
+          "t": "2026-12-22",
+          "c": 2.73
         }
       ],
       "ohlc": [
@@ -121418,13 +121418,6 @@
           "h": 5.36,
           "l": 4.45,
           "c": 4.51
-        },
-        {
-          "t": "2024-12-17",
-          "o": 4.4,
-          "h": 4.62,
-          "l": 4.39,
-          "c": 4.54
         },
         {
           "t": "2024-12-18",
@@ -124946,10 +124939,17 @@
           "h": 2.81,
           "l": 2.73,
           "c": 2.75
+        },
+        {
+          "t": "2026-12-22",
+          "o": 2.69,
+          "h": 2.77,
+          "l": 2.67,
+          "c": 2.73
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.36% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 1.13% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "BIDU",
@@ -124957,16 +124957,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 63.15,
-      "day_change_pct": -0.17,
+      "price": 63.02,
+      "day_change_pct": -0.38,
       "52w_high": 165.3,
       "52w_low": 60.12,
-      "52w_range_position_pct": 2.9,
+      "52w_range_position_pct": 2.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 103.67
-        },
         {
           "t": "2026-08-17",
           "c": 104.12
@@ -125322,6 +125318,10 @@
         {
           "t": "2026-12-21",
           "c": 63.15
+        },
+        {
+          "t": "2026-12-22",
+          "c": 63.02
         }
       ],
       "ohlc": [
@@ -126416,13 +126416,6 @@
           "h": 95.52,
           "l": 87.45,
           "c": 90.82
-        },
-        {
-          "t": "2024-12-17",
-          "o": 88.77,
-          "h": 90.49,
-          "l": 88.52,
-          "c": 90.18
         },
         {
           "t": "2024-12-18",
@@ -129944,10 +129937,17 @@
           "h": 64.55,
           "l": 63.07,
           "c": 63.15
+        },
+        {
+          "t": "2026-12-22",
+          "o": 62.25,
+          "h": 63.28,
+          "l": 62.0,
+          "c": 63.02
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.17% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 0.38% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "LI",
@@ -129955,16 +129955,12 @@
       "category": "china",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 12.24,
-      "day_change_pct": 0.41,
+      "price": 12.28,
+      "day_change_pct": 0.44,
       "52w_high": 20.09,
       "52w_low": 10.35,
-      "52w_range_position_pct": 19.4,
+      "52w_range_position_pct": 19.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 12.26
-        },
         {
           "t": "2026-08-17",
           "c": 12.41
@@ -130320,6 +130316,10 @@
         {
           "t": "2026-12-21",
           "c": 12.24
+        },
+        {
+          "t": "2026-12-22",
+          "c": 12.28
         }
       ],
       "ohlc": [
@@ -131414,13 +131414,6 @@
           "h": 25.24,
           "l": 21.85,
           "c": 22.2
-        },
-        {
-          "t": "2024-12-17",
-          "o": 21.95,
-          "h": 22.6,
-          "l": 21.92,
-          "c": 22.4
         },
         {
           "t": "2024-12-18",
@@ -134942,10 +134935,17 @@
           "h": 12.3,
           "l": 11.99,
           "c": 12.24
+        },
+        {
+          "t": "2026-12-22",
+          "o": 12.19,
+          "h": 12.32,
+          "l": 12.15,
+          "c": 12.28
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.41% on the session. Trading mid-range (19% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.44% on the session. Trading mid-range (20% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "CAT",
@@ -134953,16 +134953,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 581.44,
-      "day_change_pct": 0.08,
+      "price": 573.57,
+      "day_change_pct": -1.42,
       "52w_high": 1068.93,
       "52w_low": 508.11,
-      "52w_range_position_pct": 13.1,
+      "52w_range_position_pct": 11.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 854.54
-        },
         {
           "t": "2026-08-17",
           "c": 879.56
@@ -135318,6 +135314,10 @@
         {
           "t": "2026-12-21",
           "c": 581.44
+        },
+        {
+          "t": "2026-12-22",
+          "c": 573.57
         }
       ],
       "ohlc": [
@@ -135827,7 +135827,7 @@
         },
         {
           "t": "2023-05-12",
-          "o": 206.0,
+          "o": 205.99,
           "h": 207.58,
           "l": 197.9,
           "c": 199.43
@@ -136290,7 +136290,7 @@
         {
           "t": "2024-08-16",
           "o": 329.24,
-          "h": 338.36,
+          "h": 338.37,
           "l": 324.7,
           "c": 334.32
         },
@@ -136412,13 +136412,6 @@
           "h": 400.21,
           "l": 370.11,
           "c": 371.69
-        },
-        {
-          "t": "2024-12-17",
-          "o": 367.31,
-          "h": 370.11,
-          "l": 365.16,
-          "c": 367.09
         },
         {
           "t": "2024-12-18",
@@ -138245,7 +138238,7 @@
           "o": 602.75,
           "h": 616.51,
           "l": 601.11,
-          "c": 610.91
+          "c": 610.9
         },
         {
           "t": "2026-01-06",
@@ -138398,7 +138391,7 @@
           "t": "2026-02-05",
           "o": 677.37,
           "h": 682.3,
-          "l": 661.0,
+          "l": 661.01,
           "c": 674.16
         },
         {
@@ -138930,7 +138923,7 @@
           "t": "2026-05-27",
           "o": 901.36,
           "h": 907.82,
-          "l": 886.07,
+          "l": 886.08,
           "c": 906.09
         },
         {
@@ -139940,10 +139933,17 @@
           "h": 581.61,
           "l": 572.0,
           "c": 581.44
+        },
+        {
+          "t": "2026-12-22",
+          "o": 568.0,
+          "h": 574.54,
+          "l": 563.42,
+          "c": 573.57
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.08% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 1.42% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "DE",
@@ -139951,16 +139951,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 627.04,
-      "day_change_pct": 0.97,
+      "price": 628.65,
+      "day_change_pct": 1.23,
       "52w_high": 719.5,
       "52w_low": 455.31,
-      "52w_range_position_pct": 65.0,
+      "52w_range_position_pct": 65.6,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 607.4
-        },
         {
           "t": "2026-08-17",
           "c": 598.49
@@ -140316,6 +140312,10 @@
         {
           "t": "2026-12-21",
           "c": 627.04
+        },
+        {
+          "t": "2026-12-22",
+          "c": 628.65
         }
       ],
       "ohlc": [
@@ -140741,7 +140741,7 @@
         },
         {
           "t": "2023-02-17",
-          "o": 399.0,
+          "o": 398.99,
           "h": 415.17,
           "l": 383.25,
           "c": 412.25
@@ -141203,7 +141203,7 @@
         },
         {
           "t": "2024-05-24",
-          "o": 383.0,
+          "o": 383.01,
           "h": 384.05,
           "l": 361.69,
           "c": 362.88
@@ -141315,7 +141315,7 @@
         },
         {
           "t": "2024-09-13",
-          "o": 373.22,
+          "o": 373.23,
           "h": 383.97,
           "l": 367.9,
           "c": 383.47
@@ -141410,13 +141410,6 @@
           "h": 441.93,
           "l": 426.1,
           "c": 429.44
-        },
-        {
-          "t": "2024-12-17",
-          "o": 425.66,
-          "h": 433.82,
-          "l": 424.13,
-          "c": 432.51
         },
         {
           "t": "2024-12-18",
@@ -142158,12 +142151,12 @@
           "o": 503.68,
           "h": 509.9,
           "l": 502.23,
-          "c": 506.45
+          "c": 506.46
         },
         {
           "t": "2025-05-23",
           "o": 501.84,
-          "h": 507.56,
+          "h": 507.55,
           "l": 499.62,
           "c": 500.96
         },
@@ -142477,7 +142470,7 @@
         },
         {
           "t": "2025-07-30",
-          "o": 502.93,
+          "o": 502.92,
           "h": 505.17,
           "l": 497.31,
           "c": 500.39
@@ -143373,7 +143366,7 @@
         },
         {
           "t": "2026-02-02",
-          "o": 523.11,
+          "o": 523.1,
           "h": 530.5,
           "l": 518.28,
           "c": 528.07
@@ -143907,7 +143900,7 @@
           "t": "2026-05-21",
           "o": 544.47,
           "h": 545.28,
-          "l": 512.6,
+          "l": 512.59,
           "c": 528.71
         },
         {
@@ -144938,10 +144931,17 @@
           "h": 629.82,
           "l": 621.11,
           "c": 627.04
+        },
+        {
+          "t": "2026-12-22",
+          "o": 628.0,
+          "h": 631.15,
+          "l": 625.26,
+          "c": 628.65
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.97% on the session. Trading mid-range (65% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.23% on the session. Trading mid-range (66% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "GE",
@@ -144949,16 +144949,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 349.22,
-      "day_change_pct": 0.84,
+      "price": 347.48,
+      "day_change_pct": -0.36,
       "52w_high": 388.25,
       "52w_low": 268.17,
-      "52w_range_position_pct": 67.5,
+      "52w_range_position_pct": 66.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 367.82
-        },
         {
           "t": "2026-08-17",
           "c": 368.87
@@ -145314,6 +145310,10 @@
         {
           "t": "2026-12-21",
           "c": 349.22
+        },
+        {
+          "t": "2026-12-22",
+          "c": 347.48
         }
       ],
       "ohlc": [
@@ -146047,7 +146047,7 @@
         },
         {
           "t": "2023-12-22",
-          "o": 97.03,
+          "o": 97.02,
           "h": 100.45,
           "l": 96.58,
           "c": 99.39
@@ -146225,7 +146225,7 @@
           "o": 159.64,
           "h": 161.51,
           "l": 150.98,
-          "c": 153.61
+          "c": 153.6
         },
         {
           "t": "2024-06-21",
@@ -146408,13 +146408,6 @@
           "h": 174.35,
           "l": 162.56,
           "c": 164.11
-        },
-        {
-          "t": "2024-12-17",
-          "o": 163.9,
-          "h": 164.6,
-          "l": 161.66,
-          "c": 163.9
         },
         {
           "t": "2024-12-18",
@@ -147559,7 +147552,7 @@
         },
         {
           "t": "2025-08-15",
-          "o": 267.15,
+          "o": 267.16,
           "h": 267.93,
           "l": 263.47,
           "c": 266.09
@@ -149936,10 +149929,17 @@
           "h": 349.88,
           "l": 340.0,
           "c": 349.22
+        },
+        {
+          "t": "2026-12-22",
+          "o": 344.73,
+          "h": 349.54,
+          "l": 342.5,
+          "c": 347.48
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.84% on the session. Trading mid-range (68% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.36% on the session. Trading mid-range (66% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "BA",
@@ -149947,16 +149947,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 161.18,
-      "day_change_pct": 0.11,
+      "price": 161.15,
+      "day_change_pct": 0.03,
       "52w_high": 254.35,
       "52w_low": 147.97,
       "52w_range_position_pct": 12.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 231.67
-        },
         {
           "t": "2026-08-17",
           "c": 225.95
@@ -150312,6 +150308,10 @@
         {
           "t": "2026-12-21",
           "c": 161.18
+        },
+        {
+          "t": "2026-12-22",
+          "c": 161.15
         }
       ],
       "ohlc": [
@@ -151406,13 +151406,6 @@
           "h": 170.43,
           "l": 154.27,
           "c": 169.65
-        },
-        {
-          "t": "2024-12-17",
-          "o": 173.04,
-          "h": 175.79,
-          "l": 171.71,
-          "c": 173.03
         },
         {
           "t": "2024-12-18",
@@ -154934,10 +154927,17 @@
           "h": 161.27,
           "l": 157.15,
           "c": 161.18
+        },
+        {
+          "t": "2026-12-22",
+          "o": 160.72,
+          "h": 161.76,
+          "l": 159.71,
+          "c": 161.15
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.11% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Flat 0.03% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "HON",
@@ -154945,16 +154945,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 229.6,
-      "day_change_pct": 0.69,
+      "price": 228.87,
+      "day_change_pct": -0.24,
       "52w_high": 257.28,
       "52w_low": 196.36,
-      "52w_range_position_pct": 54.6,
+      "52w_range_position_pct": 53.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 233.23
-        },
         {
           "t": "2026-08-17",
           "c": 228.73
@@ -155310,6 +155306,10 @@
         {
           "t": "2026-12-21",
           "c": 229.6
+        },
+        {
+          "t": "2026-12-22",
+          "c": 228.87
         }
       ],
       "ohlc": [
@@ -156404,13 +156404,6 @@
           "h": 222.64,
           "l": 213.68,
           "c": 216.57
-        },
-        {
-          "t": "2024-12-17",
-          "o": 226.6,
-          "h": 226.74,
-          "l": 220.4,
-          "c": 221.81
         },
         {
           "t": "2024-12-18",
@@ -159932,10 +159925,17 @@
           "h": 230.33,
           "l": 226.07,
           "c": 229.6
+        },
+        {
+          "t": "2026-12-22",
+          "o": 229.66,
+          "h": 229.9,
+          "l": 228.16,
+          "c": 228.87
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.69% on the session. Trading mid-range (55% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.24% on the session. Trading mid-range (53% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "UPS",
@@ -159943,16 +159943,12 @@
       "category": "industrial",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 112.34,
-      "day_change_pct": 2.22,
+      "price": 113.21,
+      "day_change_pct": 0.69,
       "52w_high": 121.3,
       "52w_low": 89.72,
-      "52w_range_position_pct": 71.6,
+      "52w_range_position_pct": 74.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 101.36
-        },
         {
           "t": "2026-08-17",
           "c": 100.53
@@ -160308,6 +160304,10 @@
         {
           "t": "2026-12-21",
           "c": 112.34
+        },
+        {
+          "t": "2026-12-22",
+          "c": 113.21
         }
       ],
       "ohlc": [
@@ -160904,7 +160904,7 @@
           "o": 154.49,
           "h": 154.91,
           "l": 148.45,
-          "c": 148.84
+          "c": 148.83
         },
         {
           "t": "2023-08-11",
@@ -161402,13 +161402,6 @@
           "h": 115.24,
           "l": 110.51,
           "c": 113.34
-        },
-        {
-          "t": "2024-12-17",
-          "o": 112.67,
-          "h": 113.43,
-          "l": 111.6,
-          "c": 112.07
         },
         {
           "t": "2024-12-18",
@@ -164930,10 +164923,17 @@
           "h": 112.39,
           "l": 109.48,
           "c": 112.34
+        },
+        {
+          "t": "2026-12-22",
+          "o": 112.97,
+          "h": 113.43,
+          "l": 112.36,
+          "c": 113.21
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 2.22% on the session. Trading mid-range (72% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.69% on the session. Trading mid-range (74% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "WMT",
@@ -164941,16 +164941,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 121.66,
-      "day_change_pct": -0.18,
+      "price": 122.33,
+      "day_change_pct": 0.48,
       "52w_high": 134.57,
       "52w_low": 101.95,
-      "52w_range_position_pct": 60.4,
+      "52w_range_position_pct": 62.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 114.77
-        },
         {
           "t": "2026-08-17",
           "c": 113.83
@@ -165306,6 +165302,10 @@
         {
           "t": "2026-12-21",
           "c": 121.66
+        },
+        {
+          "t": "2026-12-22",
+          "c": 122.33
         }
       ],
       "ohlc": [
@@ -166400,13 +166400,6 @@
           "h": 94.03,
           "l": 91.39,
           "c": 92.58
-        },
-        {
-          "t": "2024-12-17",
-          "o": 93.46,
-          "h": 93.8,
-          "l": 92.65,
-          "c": 93.73
         },
         {
           "t": "2024-12-18",
@@ -167911,7 +167904,7 @@
           "o": 102.99,
           "h": 103.06,
           "l": 101.99,
-          "c": 102.1
+          "c": 102.11
         },
         {
           "t": "2025-10-29",
@@ -169928,10 +169921,17 @@
           "h": 122.19,
           "l": 119.6,
           "c": 121.66
+        },
+        {
+          "t": "2026-12-22",
+          "o": 123.43,
+          "h": 123.72,
+          "l": 121.72,
+          "c": 122.33
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.18% on the session. Trading mid-range (60% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.48% on the session. Trading mid-range (62% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "COST",
@@ -169939,16 +169939,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 1030.56,
-      "day_change_pct": -0.94,
+      "price": 1042.81,
+      "day_change_pct": 0.88,
       "52w_high": 1118.45,
       "52w_low": 818.83,
-      "52w_range_position_pct": 70.7,
+      "52w_range_position_pct": 74.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 933.46
-        },
         {
           "t": "2026-08-17",
           "c": 926.08
@@ -170304,6 +170300,10 @@
         {
           "t": "2026-12-21",
           "c": 1030.56
+        },
+        {
+          "t": "2026-12-22",
+          "c": 1042.81
         }
       ],
       "ohlc": [
@@ -170353,7 +170353,7 @@
           "t": "2022-02-04",
           "o": 453.58,
           "h": 486.06,
-          "l": 452.32,
+          "l": 452.31,
           "c": 479.91
         },
         {
@@ -170421,7 +170421,7 @@
         },
         {
           "t": "2022-04-15",
-          "o": 552.87,
+          "o": 552.86,
           "h": 554.91,
           "l": 534.37,
           "c": 545.11
@@ -170694,7 +170694,7 @@
         },
         {
           "t": "2023-01-13",
-          "o": 448.2,
+          "o": 448.19,
           "h": 451.85,
           "l": 441.28,
           "c": 450.35
@@ -170935,7 +170935,7 @@
           "o": 509.38,
           "h": 515.59,
           "l": 504.2,
-          "c": 514.47
+          "c": 514.48
         },
         {
           "t": "2023-09-15",
@@ -171400,13 +171400,6 @@
           "c": 951.71
         },
         {
-          "t": "2024-12-17",
-          "o": 956.18,
-          "h": 958.99,
-          "l": 943.44,
-          "c": 944.71
-        },
-        {
           "t": "2024-12-18",
           "o": 944.64,
           "h": 948.1,
@@ -171586,7 +171579,7 @@
           "o": 925.23,
           "h": 928.97,
           "l": 917.77,
-          "c": 922.2
+          "c": 922.19
         },
         {
           "t": "2025-01-29",
@@ -171920,7 +171913,7 @@
         {
           "t": "2025-04-07",
           "o": 854.92,
-          "h": 903.13,
+          "h": 903.14,
           "l": 839.47,
           "c": 874.54
         },
@@ -171969,7 +171962,7 @@
         {
           "t": "2025-04-16",
           "o": 936.18,
-          "h": 942.46,
+          "h": 942.45,
           "l": 923.76,
           "c": 931.96
         },
@@ -172199,7 +172192,7 @@
         },
         {
           "t": "2025-06-04",
-          "o": 1017.31,
+          "o": 1017.3,
           "h": 1020.03,
           "l": 1011.88,
           "c": 1014.11
@@ -173466,7 +173459,7 @@
         },
         {
           "t": "2026-02-24",
-          "o": 955.1,
+          "o": 955.11,
           "h": 967.21,
           "l": 953.81,
           "c": 966.77
@@ -173665,7 +173658,7 @@
           "o": 982.78,
           "h": 988.33,
           "l": 972.18,
-          "c": 986.26
+          "c": 986.25
         },
         {
           "t": "2026-04-07",
@@ -173879,7 +173872,7 @@
         },
         {
           "t": "2026-05-19",
-          "o": 1044.36,
+          "o": 1044.37,
           "h": 1063.27,
           "l": 1039.61,
           "c": 1061.16
@@ -174021,7 +174014,7 @@
           "t": "2026-06-17",
           "o": 950.3,
           "h": 953.9,
-          "l": 932.03,
+          "l": 932.04,
           "c": 936.33
         },
         {
@@ -174926,10 +174919,17 @@
           "h": 1037.8,
           "l": 1023.93,
           "c": 1030.56
+        },
+        {
+          "t": "2026-12-22",
+          "o": 1045.09,
+          "h": 1049.51,
+          "l": 1038.97,
+          "c": 1042.81
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.94% on the session. Trading mid-range (71% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.88% on the session. Trading mid-range (75% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "MCD",
@@ -174937,16 +174937,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 281.54,
-      "day_change_pct": 0.09,
+      "price": 283.54,
+      "day_change_pct": 0.8,
       "52w_high": 332.86,
       "52w_low": 227.61,
-      "52w_range_position_pct": 51.2,
+      "52w_range_position_pct": 53.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 269.03
-        },
         {
           "t": "2026-08-17",
           "c": 261.83
@@ -175302,6 +175298,10 @@
         {
           "t": "2026-12-21",
           "c": 281.54
+        },
+        {
+          "t": "2026-12-22",
+          "c": 283.54
         }
       ],
       "ohlc": [
@@ -175541,7 +175541,7 @@
           "o": 233.66,
           "h": 236.99,
           "l": 229.47,
-          "c": 235.62
+          "c": 235.61
         },
         {
           "t": "2022-08-19",
@@ -175938,7 +175938,7 @@
         {
           "t": "2023-09-15",
           "o": 258.36,
-          "h": 263.82,
+          "h": 263.81,
           "l": 256.51,
           "c": 257.01
         },
@@ -176396,13 +176396,6 @@
           "h": 288.22,
           "l": 280.86,
           "c": 282.3
-        },
-        {
-          "t": "2024-12-17",
-          "o": 283.27,
-          "h": 285.53,
-          "l": 280.6,
-          "c": 281.8
         },
         {
           "t": "2024-12-18",
@@ -177234,7 +177227,7 @@
           "t": "2025-06-11",
           "o": 289.0,
           "h": 291.89,
-          "l": 286.11,
+          "l": 286.1,
           "c": 290.47
         },
         {
@@ -177914,7 +177907,7 @@
           "o": 295.0,
           "h": 295.08,
           "l": 291.63,
-          "c": 292.73
+          "c": 292.72
         },
         {
           "t": "2025-10-30",
@@ -179924,10 +179917,17 @@
           "h": 283.25,
           "l": 280.25,
           "c": 281.54
+        },
+        {
+          "t": "2026-12-22",
+          "o": 286.0,
+          "h": 286.12,
+          "l": 283.36,
+          "c": 283.54
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.09% on the session. Trading mid-range (51% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.80% on the session. Trading mid-range (53% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "NKE",
@@ -179935,16 +179935,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 32.39,
-      "day_change_pct": 0.29,
+      "price": 32.54,
+      "day_change_pct": 0.88,
       "52w_high": 65.97,
       "52w_low": 31.33,
-      "52w_range_position_pct": 3.1,
+      "52w_range_position_pct": 3.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 39.85
-        },
         {
           "t": "2026-08-17",
           "c": 38.24
@@ -180300,6 +180296,10 @@
         {
           "t": "2026-12-21",
           "c": 32.39
+        },
+        {
+          "t": "2026-12-22",
+          "c": 32.54
         }
       ],
       "ohlc": [
@@ -181394,13 +181394,6 @@
           "h": 74.77,
           "l": 71.82,
           "c": 72.7
-        },
-        {
-          "t": "2024-12-17",
-          "o": 72.81,
-          "h": 74.13,
-          "l": 72.7,
-          "c": 73.41
         },
         {
           "t": "2024-12-18",
@@ -184922,10 +184915,17 @@
           "h": 32.59,
           "l": 31.33,
           "c": 32.39
+        },
+        {
+          "t": "2026-12-22",
+          "o": 32.39,
+          "h": 32.66,
+          "l": 31.97,
+          "c": 32.54
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.29% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Up 0.88% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "SBUX",
@@ -184933,16 +184933,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 103.44,
-      "day_change_pct": -0.15,
+      "price": 104.64,
+      "day_change_pct": 0.99,
       "52w_high": 112.12,
       "52w_low": 81.06,
-      "52w_range_position_pct": 72.1,
+      "52w_range_position_pct": 75.9,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 107.06
-        },
         {
           "t": "2026-08-17",
           "c": 107.29
@@ -185298,6 +185294,10 @@
         {
           "t": "2026-12-21",
           "c": 103.44
+        },
+        {
+          "t": "2026-12-22",
+          "c": 104.64
         }
       ],
       "ohlc": [
@@ -186392,13 +186392,6 @@
           "h": 95.66,
           "l": 92.2,
           "c": 92.66
-        },
-        {
-          "t": "2024-12-17",
-          "o": 88.47,
-          "h": 89.35,
-          "l": 87.55,
-          "c": 87.59
         },
         {
           "t": "2024-12-18",
@@ -189920,10 +189913,17 @@
           "h": 105.03,
           "l": 103.03,
           "c": 103.44
+        },
+        {
+          "t": "2026-12-22",
+          "o": 104.36,
+          "h": 104.79,
+          "l": 103.01,
+          "c": 104.64
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.15% on the session. Trading mid-range (72% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.99% on the session. Trading mid-range (76% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "HD",
@@ -189931,16 +189931,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 327.56,
-      "day_change_pct": -0.0,
+      "price": 329.79,
+      "day_change_pct": 0.68,
       "52w_high": 386.64,
       "52w_low": 275.34,
-      "52w_range_position_pct": 46.9,
+      "52w_range_position_pct": 48.9,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 334.18
-        },
         {
           "t": "2026-08-17",
           "c": 333.22
@@ -190296,6 +190292,10 @@
         {
           "t": "2026-12-21",
           "c": 327.56
+        },
+        {
+          "t": "2026-12-22",
+          "c": 329.79
         }
       ],
       "ohlc": [
@@ -190357,7 +190357,7 @@
         },
         {
           "t": "2022-02-18",
-          "o": 305.84,
+          "o": 305.83,
           "h": 314.11,
           "l": 302.41,
           "c": 304.84
@@ -190590,7 +190590,7 @@
           "t": "2022-10-07",
           "o": 251.64,
           "h": 262.36,
-          "l": 250.34,
+          "l": 250.35,
           "c": 254.62
         },
         {
@@ -190996,7 +190996,7 @@
           "t": "2023-11-17",
           "o": 264.72,
           "h": 284.17,
-          "l": 264.21,
+          "l": 264.22,
           "c": 282.64
         },
         {
@@ -191071,7 +191071,7 @@
         },
         {
           "t": "2024-02-02",
-          "o": 328.87,
+          "o": 328.88,
           "h": 333.5,
           "l": 324.12,
           "c": 330.8
@@ -191390,13 +191390,6 @@
           "h": 413.97,
           "l": 391.98,
           "c": 395.59
-        },
-        {
-          "t": "2024-12-17",
-          "o": 388.97,
-          "h": 389.35,
-          "l": 385.39,
-          "c": 387.51
         },
         {
           "t": "2024-12-18",
@@ -191879,7 +191872,7 @@
           "o": 337.49,
           "h": 352.04,
           "l": 336.68,
-          "c": 349.9
+          "c": 349.89
         },
         {
           "t": "2025-04-01",
@@ -192649,7 +192642,7 @@
           "o": 404.31,
           "h": 406.32,
           "l": 401.66,
-          "c": 405.7
+          "c": 405.71
         },
         {
           "t": "2025-09-09",
@@ -192697,7 +192690,7 @@
           "t": "2025-09-17",
           "o": 410.05,
           "h": 412.28,
-          "l": 401.71,
+          "l": 401.72,
           "c": 402.86
         },
         {
@@ -192761,7 +192754,7 @@
           "o": 392.85,
           "h": 393.2,
           "l": 389.8,
-          "c": 391.45
+          "c": 391.46
         },
         {
           "t": "2025-10-01",
@@ -193095,7 +193088,7 @@
         {
           "t": "2025-12-08",
           "o": 342.22,
-          "h": 342.36,
+          "h": 342.35,
           "l": 336.14,
           "c": 340.24
         },
@@ -193304,7 +193297,7 @@
         },
         {
           "t": "2026-01-22",
-          "o": 375.77,
+          "o": 375.76,
           "h": 379.8,
           "l": 370.01,
           "c": 370.49
@@ -194214,7 +194207,7 @@
         },
         {
           "t": "2026-07-30",
-          "o": 330.37,
+          "o": 330.36,
           "h": 331.06,
           "l": 325.69,
           "c": 328.75
@@ -194918,10 +194911,17 @@
           "h": 332.79,
           "l": 327.07,
           "c": 327.56
+        },
+        {
+          "t": "2026-12-22",
+          "o": 329.98,
+          "h": 330.48,
+          "l": 327.1,
+          "c": 329.79
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.00% on the session. Trading mid-range (47% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.68% on the session. Trading mid-range (49% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "TGT",
@@ -194929,16 +194929,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 159.19,
-      "day_change_pct": -4.68,
+      "price": 159.83,
+      "day_change_pct": 0.24,
       "52w_high": 180.86,
       "52w_low": 90.62,
-      "52w_range_position_pct": 76.0,
+      "52w_range_position_pct": 76.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 153.4
-        },
         {
           "t": "2026-08-17",
           "c": 149.95
@@ -195294,6 +195290,10 @@
         {
           "t": "2026-12-21",
           "c": 159.19
+        },
+        {
+          "t": "2026-12-22",
+          "c": 159.83
         }
       ],
       "ohlc": [
@@ -196388,13 +196388,6 @@
           "h": 127.83,
           "l": 123.1,
           "c": 124.51
-        },
-        {
-          "t": "2024-12-17",
-          "o": 121.75,
-          "h": 122.18,
-          "l": 120.23,
-          "c": 121.8
         },
         {
           "t": "2024-12-18",
@@ -199916,10 +199909,17 @@
           "h": 166.86,
           "l": 158.48,
           "c": 159.19
+        },
+        {
+          "t": "2026-12-22",
+          "o": 160.94,
+          "h": 161.94,
+          "l": 159.14,
+          "c": 159.83
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 4.68% on the session. Trading mid-range (76% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.24% on the session. Trading mid-range (77% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "DIS",
@@ -199927,16 +199927,12 @@
       "category": "consumer",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 130.73,
-      "day_change_pct": 0.06,
+      "price": 131.88,
+      "day_change_pct": 0.88,
       "52w_high": 133.35,
       "52w_low": 90.78,
-      "52w_range_position_pct": 93.8,
+      "52w_range_position_pct": 96.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 106.03
-        },
         {
           "t": "2026-08-17",
           "c": 102.7
@@ -200292,6 +200288,10 @@
         {
           "t": "2026-12-21",
           "c": 130.73
+        },
+        {
+          "t": "2026-12-22",
+          "c": 131.88
         }
       ],
       "ohlc": [
@@ -201386,13 +201386,6 @@
           "h": 113.63,
           "l": 109.86,
           "c": 109.9
-        },
-        {
-          "t": "2024-12-17",
-          "o": 108.14,
-          "h": 111.07,
-          "l": 107.92,
-          "c": 110.08
         },
         {
           "t": "2024-12-18",
@@ -202993,7 +202986,7 @@
         {
           "t": "2025-11-17",
           "o": 103.44,
-          "h": 105.31,
+          "h": 105.32,
           "l": 102.82,
           "c": 103.38
         },
@@ -204914,10 +204907,17 @@
           "h": 131.17,
           "l": 128.78,
           "c": 130.73
+        },
+        {
+          "t": "2026-12-22",
+          "o": 131.89,
+          "h": 132.45,
+          "l": 131.31,
+          "c": 131.88
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.06% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
+      "addie_commentary": "Up 0.88% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
     },
     {
       "symbol": "JPM",
@@ -204925,16 +204925,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 305.93,
-      "day_change_pct": 0.07,
+      "price": 307.21,
+      "day_change_pct": 0.3,
       "52w_high": 364.68,
       "52w_low": 275.06,
-      "52w_range_position_pct": 34.4,
+      "52w_range_position_pct": 35.9,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 361.04
-        },
         {
           "t": "2026-08-17",
           "c": 359.17
@@ -205290,6 +205286,10 @@
         {
           "t": "2026-12-21",
           "c": 305.93
+        },
+        {
+          "t": "2026-12-22",
+          "c": 307.21
         }
       ],
       "ohlc": [
@@ -206384,13 +206384,6 @@
           "h": 238.23,
           "l": 229.76,
           "c": 230.53
-        },
-        {
-          "t": "2024-12-17",
-          "o": 229.29,
-          "h": 229.64,
-          "l": 227.35,
-          "c": 229.01
         },
         {
           "t": "2024-12-18",
@@ -207724,7 +207717,7 @@
         },
         {
           "t": "2025-09-24",
-          "o": 306.62,
+          "o": 306.63,
           "h": 309.1,
           "l": 304.3,
           "c": 306.01
@@ -208027,7 +208020,7 @@
           "t": "2025-11-24",
           "o": 292.6,
           "h": 294.15,
-          "l": 288.94,
+          "l": 288.95,
           "c": 292.37
         },
         {
@@ -209912,10 +209905,17 @@
           "h": 306.72,
           "l": 303.54,
           "c": 305.93
+        },
+        {
+          "t": "2026-12-22",
+          "o": 306.41,
+          "h": 307.25,
+          "l": 304.5,
+          "c": 307.21
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.07% on the session. Trading mid-range (34% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.30% on the session. Trading mid-range (36% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "GS",
@@ -209923,16 +209923,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 820.7,
-      "day_change_pct": 0.02,
+      "price": 810.69,
+      "day_change_pct": -1.24,
       "52w_high": 1141.6,
       "52w_low": 768.19,
-      "52w_range_position_pct": 14.1,
+      "52w_range_position_pct": 11.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 1028.26
-        },
         {
           "t": "2026-08-17",
           "c": 1040.03
@@ -210288,6 +210284,10 @@
         {
           "t": "2026-12-21",
           "c": 820.7
+        },
+        {
+          "t": "2026-12-22",
+          "c": 810.69
         }
       ],
       "ohlc": [
@@ -211384,13 +211384,6 @@
           "c": 562.16
         },
         {
-          "t": "2024-12-17",
-          "o": 557.71,
-          "h": 558.45,
-          "l": 549.5,
-          "c": 551.79
-        },
-        {
           "t": "2024-12-18",
           "o": 554.49,
           "h": 556.39,
@@ -211702,7 +211695,7 @@
           "t": "2025-02-25",
           "o": 603.5,
           "h": 606.18,
-          "l": 581.87,
+          "l": 581.86,
           "c": 590.42
         },
         {
@@ -212907,7 +212900,7 @@
           "o": 763.92,
           "h": 786.91,
           "l": 761.03,
-          "c": 770.36
+          "c": 770.35
         },
         {
           "t": "2025-10-31",
@@ -213562,9 +213555,9 @@
         },
         {
           "t": "2026-03-18",
-          "o": 788.92,
+          "o": 788.93,
           "h": 803.89,
-          "l": 788.92,
+          "l": 788.93,
           "c": 793.34
         },
         {
@@ -214910,10 +214903,17 @@
           "h": 826.35,
           "l": 817.22,
           "c": 820.7
+        },
+        {
+          "t": "2026-12-22",
+          "o": 811.4,
+          "h": 814.49,
+          "l": 803.68,
+          "c": 810.69
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.02% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 1.24% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "BAC",
@@ -214921,16 +214921,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 46.9,
-      "day_change_pct": -0.13,
+      "price": 46.4,
+      "day_change_pct": -1.21,
       "52w_high": 64.46,
       "52w_low": 43.55,
-      "52w_range_position_pct": 16.0,
+      "52w_range_position_pct": 13.6,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 63.73
-        },
         {
           "t": "2026-08-17",
           "c": 63.14
@@ -215286,6 +215282,10 @@
         {
           "t": "2026-12-21",
           "c": 46.9
+        },
+        {
+          "t": "2026-12-22",
+          "c": 46.4
         }
       ],
       "ohlc": [
@@ -216380,13 +216380,6 @@
           "h": 44.67,
           "l": 43.36,
           "c": 43.64
-        },
-        {
-          "t": "2024-12-17",
-          "o": 43.18,
-          "h": 43.18,
-          "l": 42.63,
-          "c": 43.04
         },
         {
           "t": "2024-12-18",
@@ -219908,10 +219901,17 @@
           "h": 47.1,
           "l": 46.55,
           "c": 46.9
+        },
+        {
+          "t": "2026-12-22",
+          "o": 46.96,
+          "h": 47.17,
+          "l": 46.25,
+          "c": 46.4
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.13% on the session. Trading mid-range (16% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 1.21% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "V",
@@ -219919,16 +219919,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 432.7,
-      "day_change_pct": -0.24,
+      "price": 437.15,
+      "day_change_pct": 0.78,
       "52w_high": 441.49,
       "52w_low": 292.2,
-      "52w_range_position_pct": 94.1,
+      "52w_range_position_pct": 97.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 363.48
-        },
         {
           "t": "2026-08-17",
           "c": 358.18
@@ -220284,6 +220280,10 @@
         {
           "t": "2026-12-21",
           "c": 432.7
+        },
+        {
+          "t": "2026-12-22",
+          "c": 437.15
         }
       ],
       "ohlc": [
@@ -221378,13 +221378,6 @@
           "h": 312.26,
           "l": 302.1,
           "c": 310.08
-        },
-        {
-          "t": "2024-12-17",
-          "o": 311.14,
-          "h": 314.12,
-          "l": 310.47,
-          "c": 313.59
         },
         {
           "t": "2024-12-18",
@@ -222504,7 +222497,7 @@
           "o": 332.86,
           "h": 333.97,
           "l": 330.66,
-          "c": 332.03
+          "c": 332.04
         },
         {
           "t": "2025-08-12",
@@ -224906,10 +224899,17 @@
           "h": 433.57,
           "l": 426.91,
           "c": 432.7
+        },
+        {
+          "t": "2026-12-22",
+          "o": 436.27,
+          "h": 439.45,
+          "l": 435.5,
+          "c": 437.15
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.24% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
+      "addie_commentary": "Up 0.78% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
     },
     {
       "symbol": "MA",
@@ -224917,16 +224917,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 658.99,
-      "day_change_pct": -0.01,
+      "price": 666.86,
+      "day_change_pct": 1.19,
       "52w_high": 682.16,
       "52w_low": 463.04,
-      "52w_range_position_pct": 89.4,
+      "52w_range_position_pct": 93.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 568.43
-        },
         {
           "t": "2026-08-17",
           "c": 561.41
@@ -225282,6 +225278,10 @@
         {
           "t": "2026-12-21",
           "c": 658.99
+        },
+        {
+          "t": "2026-12-22",
+          "c": 666.86
         }
       ],
       "ohlc": [
@@ -226378,13 +226378,6 @@
           "c": 522.62
         },
         {
-          "t": "2024-12-17",
-          "o": 523.01,
-          "h": 525.36,
-          "l": 518.54,
-          "c": 524.6
-        },
-        {
           "t": "2024-12-18",
           "o": 523.92,
           "h": 530.65,
@@ -227213,7 +227206,7 @@
         {
           "t": "2025-06-11",
           "o": 584.98,
-          "h": 589.33,
+          "h": 589.34,
           "l": 582.29,
           "c": 585.4
         },
@@ -229904,10 +229897,17 @@
           "h": 661.75,
           "l": 653.61,
           "c": 658.99
+        },
+        {
+          "t": "2026-12-22",
+          "o": 663.65,
+          "h": 669.4,
+          "l": 662.04,
+          "c": 666.86
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.01% on the session. Trading mid-range (89% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.19% on the session. Within 10% of its 52-week high \u2014 momentum favors continuation, but there's little cushion before this stretches into new-high territory. A sentiment shift lands closer to the top of the range than the bottom."
     },
     {
       "symbol": "WFC",
@@ -229915,16 +229915,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 78.25,
+      "price": 78.16,
       "day_change_pct": -0.32,
       "52w_high": 95.61,
       "52w_low": 71.94,
-      "52w_range_position_pct": 26.7,
+      "52w_range_position_pct": 26.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 88.3
-        },
         {
           "t": "2026-08-17",
           "c": 87.02
@@ -230280,6 +230276,10 @@
         {
           "t": "2026-12-21",
           "c": 78.25
+        },
+        {
+          "t": "2026-12-22",
+          "c": 78.16
         }
       ],
       "ohlc": [
@@ -231376,13 +231376,6 @@
           "c": 67.43
         },
         {
-          "t": "2024-12-17",
-          "o": 68.01,
-          "h": 68.48,
-          "l": 67.37,
-          "c": 67.78
-        },
-        {
           "t": "2024-12-18",
           "o": 67.59,
           "h": 68.44,
@@ -232000,9 +231993,9 @@
         },
         {
           "t": "2025-04-29",
-          "o": 66.32,
+          "o": 66.33,
           "h": 68.62,
-          "l": 66.32,
+          "l": 66.33,
           "c": 68.39
         },
         {
@@ -232714,7 +232707,7 @@
         },
         {
           "t": "2025-09-24",
-          "o": 82.35,
+          "o": 82.36,
           "h": 83.06,
           "l": 81.39,
           "c": 81.83
@@ -232738,7 +232731,7 @@
           "o": 82.4,
           "h": 82.88,
           "l": 81.76,
-          "c": 82.36
+          "c": 82.35
         },
         {
           "t": "2025-09-30",
@@ -234902,10 +234895,17 @@
           "h": 78.73,
           "l": 77.52,
           "c": 78.25
+        },
+        {
+          "t": "2026-12-22",
+          "o": 78.44,
+          "h": 78.6,
+          "l": 77.82,
+          "c": 78.16
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.32% on the session. Trading mid-range (27% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.32% on the session. Trading mid-range (26% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "MS",
@@ -234913,16 +234913,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 168.4,
-      "day_change_pct": 0.11,
+      "price": 166.68,
+      "day_change_pct": -1.02,
       "52w_high": 229.58,
       "52w_low": 150.24,
-      "52w_range_position_pct": 22.9,
+      "52w_range_position_pct": 20.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 216.04
-        },
         {
           "t": "2026-08-17",
           "c": 216.89
@@ -235278,6 +235274,10 @@
         {
           "t": "2026-12-21",
           "c": 168.4
+        },
+        {
+          "t": "2026-12-22",
+          "c": 166.68
         }
       ],
       "ohlc": [
@@ -236374,13 +236374,6 @@
           "c": 121.18
         },
         {
-          "t": "2024-12-17",
-          "o": 121.85,
-          "h": 122.42,
-          "l": 120.97,
-          "c": 121.51
-        },
-        {
           "t": "2024-12-18",
           "o": 121.91,
           "h": 122.12,
@@ -236515,7 +236508,7 @@
         },
         {
           "t": "2025-01-17",
-          "o": 129.52,
+          "o": 129.51,
           "h": 131.34,
           "l": 127.96,
           "c": 131.14
@@ -236727,7 +236720,7 @@
           "t": "2025-03-04",
           "o": 121.1,
           "h": 121.19,
-          "l": 114.19,
+          "l": 114.18,
           "c": 116.55
         },
         {
@@ -237708,7 +237701,7 @@
           "o": 156.07,
           "h": 159.37,
           "l": 155.12,
-          "c": 156.24
+          "c": 156.25
         },
         {
           "t": "2025-09-24",
@@ -238149,7 +238142,7 @@
           "o": 173.65,
           "h": 176.26,
           "l": 173.48,
-          "c": 175.78
+          "c": 175.77
         },
         {
           "t": "2025-12-23",
@@ -238688,7 +238681,7 @@
           "o": 185.33,
           "h": 191.33,
           "l": 184.77,
-          "c": 188.41
+          "c": 188.4
         },
         {
           "t": "2026-04-16",
@@ -239900,10 +239893,17 @@
           "h": 169.56,
           "l": 167.46,
           "c": 168.4
+        },
+        {
+          "t": "2026-12-22",
+          "o": 166.94,
+          "h": 168.0,
+          "l": 165.94,
+          "c": 166.68
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.11% on the session. Trading mid-range (23% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 1.02% on the session. Trading mid-range (21% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "BRK-B",
@@ -239911,16 +239911,12 @@
       "category": "finance",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 577.74,
-      "day_change_pct": -0.02,
+      "price": 582.33,
+      "day_change_pct": 0.7,
       "52w_high": 596.92,
       "52w_low": 464.01,
-      "52w_range_position_pct": 85.6,
+      "52w_range_position_pct": 89.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 504.03
-        },
         {
           "t": "2026-08-17",
           "c": 498.23
@@ -240276,6 +240272,10 @@
         {
           "t": "2026-12-21",
           "c": 577.74
+        },
+        {
+          "t": "2026-12-22",
+          "c": 582.33
         }
       ],
       "ohlc": [
@@ -241370,13 +241370,6 @@
           "h": 471.7,
           "l": 457.01,
           "c": 457.9
-        },
-        {
-          "t": "2024-12-17",
-          "o": 454.7,
-          "h": 456.62,
-          "l": 452.06,
-          "c": 455.66
         },
         {
           "t": "2024-12-18",
@@ -244898,10 +244891,17 @@
           "h": 580.26,
           "l": 574.8,
           "c": 577.74
+        },
+        {
+          "t": "2026-12-22",
+          "o": 582.96,
+          "h": 584.63,
+          "l": 580.6,
+          "c": 582.33
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.02% on the session. Trading mid-range (86% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.70% on the session. Trading mid-range (89% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "XOM",
@@ -244909,16 +244909,12 @@
       "category": "energy",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 155.9,
-      "day_change_pct": -0.07,
+      "price": 158.68,
+      "day_change_pct": 1.39,
       "52w_high": 187.32,
-      "52w_low": 112.97,
-      "52w_range_position_pct": 57.7,
+      "52w_low": 114.31,
+      "52w_range_position_pct": 60.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 158.07
-        },
         {
           "t": "2026-08-17",
           "c": 160.45
@@ -245274,6 +245270,10 @@
         {
           "t": "2026-12-21",
           "c": 155.9
+        },
+        {
+          "t": "2026-12-22",
+          "c": 158.68
         }
       ],
       "ohlc": [
@@ -245505,7 +245505,7 @@
           "t": "2022-08-05",
           "o": 81.83,
           "h": 82.32,
-          "l": 74.48,
+          "l": 74.49,
           "c": 76.36
         },
         {
@@ -246370,13 +246370,6 @@
           "c": 104.16
         },
         {
-          "t": "2024-12-17",
-          "o": 100.77,
-          "h": 101.65,
-          "l": 100.35,
-          "c": 101.5
-        },
-        {
           "t": "2024-12-18",
           "o": 101.08,
           "h": 102.27,
@@ -247141,7 +247134,7 @@
         },
         {
           "t": "2025-05-29",
-          "o": 97.87,
+          "o": 97.86,
           "h": 98.41,
           "l": 97.36,
           "c": 98.26
@@ -248130,7 +248123,7 @@
           "t": "2025-12-18",
           "o": 113.97,
           "h": 113.97,
-          "l": 112.64,
+          "l": 112.65,
           "c": 113.53
         },
         {
@@ -249896,10 +249889,17 @@
           "h": 156.35,
           "l": 154.0,
           "c": 155.9
+        },
+        {
+          "t": "2026-12-22",
+          "o": 158.69,
+          "h": 159.54,
+          "l": 157.79,
+          "c": 158.68
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.07% on the session. Trading mid-range (58% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.39% on the session. Trading mid-range (61% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "CVX",
@@ -249907,16 +249907,12 @@
       "category": "energy",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 204.29,
-      "day_change_pct": 0.08,
+      "price": 208.15,
+      "day_change_pct": 1.78,
       "52w_high": 234.53,
-      "52w_low": 142.01,
-      "52w_range_position_pct": 67.3,
+      "52w_low": 143.47,
+      "52w_range_position_pct": 71.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 196.64
-        },
         {
           "t": "2026-08-17",
           "c": 199.29
@@ -250272,6 +250268,10 @@
         {
           "t": "2026-12-21",
           "c": 204.29
+        },
+        {
+          "t": "2026-12-22",
+          "c": 208.15
         }
       ],
       "ohlc": [
@@ -251368,13 +251368,6 @@
           "c": 141.88
         },
         {
-          "t": "2024-12-17",
-          "o": 136.47,
-          "h": 137.07,
-          "l": 135.46,
-          "c": 136.57
-        },
-        {
           "t": "2024-12-18",
           "o": 136.25,
           "h": 137.09,
@@ -252385,7 +252378,7 @@
         {
           "t": "2025-07-21",
           "o": 142.68,
-          "h": 143.13,
+          "h": 143.12,
           "l": 140.73,
           "c": 141.25
         },
@@ -252776,7 +252769,7 @@
         },
         {
           "t": "2025-10-08",
-          "o": 147.29,
+          "o": 147.28,
           "h": 147.59,
           "l": 145.83,
           "c": 146.69
@@ -253778,7 +253771,7 @@
         {
           "t": "2026-05-05",
           "o": 186.3,
-          "h": 188.69,
+          "h": 188.68,
           "l": 185.55,
           "c": 187.68
         },
@@ -254894,10 +254887,17 @@
           "h": 204.44,
           "l": 200.41,
           "c": 204.29
+        },
+        {
+          "t": "2026-12-22",
+          "o": 206.03,
+          "h": 208.92,
+          "l": 206.03,
+          "c": 208.15
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.08% on the session. Trading mid-range (67% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.78% on the session. Trading mid-range (71% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "OXY",
@@ -254905,16 +254905,12 @@
       "category": "energy",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 50.98,
-      "day_change_pct": -0.23,
+      "price": 52.46,
+      "day_change_pct": 2.51,
       "52w_high": 66.49,
       "52w_low": 38.7,
-      "52w_range_position_pct": 44.2,
+      "52w_range_position_pct": 49.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 57.79
-        },
         {
           "t": "2026-08-17",
           "c": 58.47
@@ -255270,6 +255266,10 @@
         {
           "t": "2026-12-21",
           "c": 50.98
+        },
+        {
+          "t": "2026-12-22",
+          "c": 52.46
         }
       ],
       "ohlc": [
@@ -256364,13 +256364,6 @@
           "h": 46.97,
           "l": 45.53,
           "c": 45.73
-        },
-        {
-          "t": "2024-12-17",
-          "o": 44.34,
-          "h": 44.71,
-          "l": 43.96,
-          "c": 44.7
         },
         {
           "t": "2024-12-18",
@@ -259892,10 +259885,17 @@
           "h": 51.2,
           "l": 50.15,
           "c": 50.98
+        },
+        {
+          "t": "2026-12-22",
+          "o": 51.77,
+          "h": 52.48,
+          "l": 51.67,
+          "c": 52.46
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.23% on the session. Trading mid-range (44% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 2.51% on the session. Trading mid-range (50% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "COP",
@@ -259903,16 +259903,12 @@
       "category": "energy",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 132.37,
-      "day_change_pct": 0.01,
+      "price": 135.7,
+      "day_change_pct": 2.52,
       "52w_high": 153.27,
       "52w_low": 88.21,
-      "52w_range_position_pct": 67.9,
+      "52w_range_position_pct": 73.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 125.12
-        },
         {
           "t": "2026-08-17",
           "c": 126.73
@@ -260268,6 +260264,10 @@
         {
           "t": "2026-12-21",
           "c": 132.37
+        },
+        {
+          "t": "2026-12-22",
+          "c": 135.7
         }
       ],
       "ohlc": [
@@ -261362,13 +261362,6 @@
           "h": 98.7,
           "l": 94.5,
           "c": 94.91
-        },
-        {
-          "t": "2024-12-17",
-          "o": 92.8,
-          "h": 93.26,
-          "l": 90.9,
-          "c": 92.32
         },
         {
           "t": "2024-12-18",
@@ -264890,10 +264883,17 @@
           "h": 132.91,
           "l": 129.7,
           "c": 132.37
+        },
+        {
+          "t": "2026-12-22",
+          "o": 134.34,
+          "h": 136.99,
+          "l": 134.03,
+          "c": 135.7
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.01% on the session. Trading mid-range (68% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 2.52% on the session. Trading mid-range (73% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "SLB",
@@ -264901,16 +264901,12 @@
       "category": "energy",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 45.76,
-      "day_change_pct": -0.04,
+      "price": 46.31,
+      "day_change_pct": 1.23,
       "52w_high": 59.79,
       "52w_low": 36.71,
-      "52w_range_position_pct": 39.2,
+      "52w_range_position_pct": 41.6,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 53.17
-        },
         {
           "t": "2026-08-17",
           "c": 53.26
@@ -265266,6 +265262,10 @@
         {
           "t": "2026-12-21",
           "c": 45.76
+        },
+        {
+          "t": "2026-12-22",
+          "c": 46.31
         }
       ],
       "ohlc": [
@@ -265607,7 +265607,7 @@
         },
         {
           "t": "2022-11-25",
-          "o": 46.33,
+          "o": 46.32,
           "h": 48.61,
           "l": 44.17,
           "c": 45.95
@@ -266362,13 +266362,6 @@
           "c": 38.13
         },
         {
-          "t": "2024-12-17",
-          "o": 37.33,
-          "h": 37.54,
-          "l": 36.69,
-          "c": 36.9
-        },
-        {
           "t": "2024-12-18",
           "o": 36.94,
           "h": 37.17,
@@ -266512,7 +266505,7 @@
           "t": "2025-01-21",
           "o": 41.66,
           "h": 42.34,
-          "l": 41.1,
+          "l": 41.09,
           "c": 41.46
         },
         {
@@ -269888,10 +269881,17 @@
           "h": 46.08,
           "l": 44.84,
           "c": 45.76
+        },
+        {
+          "t": "2026-12-22",
+          "o": 46.16,
+          "h": 46.55,
+          "l": 45.97,
+          "c": 46.31
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.04% on the session. Trading mid-range (39% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.23% on the session. Trading mid-range (42% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "UNH",
@@ -269899,16 +269899,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 348.73,
-      "day_change_pct": 0.14,
+      "price": 345.0,
+      "day_change_pct": -0.86,
       "52w_high": 455.86,
       "52w_low": 251.34,
-      "52w_range_position_pct": 47.6,
+      "52w_range_position_pct": 45.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 396.71
-        },
         {
           "t": "2026-08-17",
           "c": 390.68
@@ -270264,6 +270260,10 @@
         {
           "t": "2026-12-21",
           "c": 348.73
+        },
+        {
+          "t": "2026-12-22",
+          "c": 345.0
         }
       ],
       "ohlc": [
@@ -270697,7 +270697,7 @@
         {
           "t": "2023-02-24",
           "o": 458.14,
-          "h": 462.48,
+          "h": 462.47,
           "l": 445.51,
           "c": 446.73
         },
@@ -271360,13 +271360,6 @@
           "c": 494.93
         },
         {
-          "t": "2024-12-17",
-          "o": 463.09,
-          "h": 471.27,
-          "l": 452.46,
-          "c": 461.69
-        },
-        {
           "t": "2024-12-18",
           "o": 464.45,
           "h": 481.68,
@@ -271525,7 +271518,7 @@
           "o": 501.96,
           "h": 505.39,
           "l": 493.83,
-          "c": 503.77
+          "c": 503.76
         },
         {
           "t": "2025-01-24",
@@ -271824,7 +271817,7 @@
         {
           "t": "2025-03-26",
           "o": 492.0,
-          "h": 499.4,
+          "h": 499.41,
           "l": 489.76,
           "c": 494.87
         },
@@ -271853,7 +271846,7 @@
           "t": "2025-04-01",
           "o": 502.07,
           "h": 504.39,
-          "l": 497.5,
+          "l": 497.49,
           "c": 499.57
         },
         {
@@ -271879,7 +271872,7 @@
         },
         {
           "t": "2025-04-07",
-          "o": 490.28,
+          "o": 490.29,
           "h": 505.37,
           "l": 480.92,
           "c": 501.08
@@ -274886,10 +274879,17 @@
           "h": 348.81,
           "l": 341.02,
           "c": 348.73
+        },
+        {
+          "t": "2026-12-22",
+          "o": 351.48,
+          "h": 352.14,
+          "l": 344.06,
+          "c": 345.0
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.14% on the session. Trading mid-range (48% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.86% on the session. Trading mid-range (46% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "JNJ",
@@ -274897,16 +274897,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 254.43,
-      "day_change_pct": -0.06,
+      "price": 254.45,
+      "day_change_pct": -0.05,
       "52w_high": 288.81,
       "52w_low": 196.75,
       "52w_range_position_pct": 62.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 257.79
-        },
         {
           "t": "2026-08-17",
           "c": 259.79
@@ -275262,6 +275258,10 @@
         {
           "t": "2026-12-21",
           "c": 254.43
+        },
+        {
+          "t": "2026-12-22",
+          "c": 254.45
         }
       ],
       "ohlc": [
@@ -276356,13 +276356,6 @@
           "h": 143.38,
           "l": 137.82,
           "c": 139.32
-        },
-        {
-          "t": "2024-12-17",
-          "o": 136.68,
-          "h": 139.36,
-          "l": 136.55,
-          "c": 139.12
         },
         {
           "t": "2024-12-18",
@@ -279884,10 +279877,17 @@
           "h": 255.47,
           "l": 251.55,
           "c": 254.43
+        },
+        {
+          "t": "2026-12-22",
+          "o": 257.2,
+          "h": 258.9,
+          "l": 254.33,
+          "c": 254.45
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.06% on the session. Trading mid-range (63% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Flat 0.05% on the session. Trading mid-range (63% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "PFE",
@@ -279895,16 +279895,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 26.11,
-      "day_change_pct": -0.15,
+      "price": 26.27,
+      "day_change_pct": 0.67,
       "52w_high": 30.99,
       "52w_low": 22.88,
-      "52w_range_position_pct": 39.8,
+      "52w_range_position_pct": 41.9,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 26.4
-        },
         {
           "t": "2026-08-17",
           "c": 26.48
@@ -280260,6 +280256,10 @@
         {
           "t": "2026-12-21",
           "c": 26.11
+        },
+        {
+          "t": "2026-12-22",
+          "c": 26.27
         }
       ],
       "ohlc": [
@@ -281354,13 +281354,6 @@
           "h": 23.11,
           "l": 21.9,
           "c": 22.36
-        },
-        {
-          "t": "2024-12-17",
-          "o": 22.64,
-          "h": 23.13,
-          "l": 22.6,
-          "c": 23.1
         },
         {
           "t": "2024-12-18",
@@ -284882,10 +284875,17 @@
           "h": 26.17,
           "l": 25.41,
           "c": 26.11
+        },
+        {
+          "t": "2026-12-22",
+          "o": 26.32,
+          "h": 26.43,
+          "l": 26.17,
+          "c": 26.27
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.15% on the session. Trading mid-range (40% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.67% on the session. Trading mid-range (42% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "LLY",
@@ -284893,16 +284893,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 1314.47,
-      "day_change_pct": -0.1,
+      "price": 1322.28,
+      "day_change_pct": 0.4,
       "52w_high": 1475.25,
       "52w_low": 846.81,
-      "52w_range_position_pct": 74.4,
+      "52w_range_position_pct": 75.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 1178.73
-        },
         {
           "t": "2026-08-17",
           "c": 1181.73
@@ -285258,6 +285254,10 @@
         {
           "t": "2026-12-21",
           "c": 1314.47
+        },
+        {
+          "t": "2026-12-22",
+          "c": 1322.28
         }
       ],
       "ohlc": [
@@ -285524,7 +285524,7 @@
           "t": "2022-09-09",
           "o": 293.24,
           "h": 309.91,
-          "l": 292.55,
+          "l": 292.54,
           "c": 307.52
         },
         {
@@ -285889,7 +285889,7 @@
           "o": 547.16,
           "h": 574.87,
           "l": 540.77,
-          "c": 573.81
+          "c": 573.8
         },
         {
           "t": "2023-09-15",
@@ -285979,7 +285979,7 @@
           "t": "2023-12-08",
           "o": 570.62,
           "h": 586.47,
-          "l": 562.98,
+          "l": 562.97,
           "c": 586.23
         },
         {
@@ -286078,7 +286078,7 @@
           "o": 738.63,
           "h": 754.14,
           "l": 714.48,
-          "c": 740.55
+          "c": 740.56
         },
         {
           "t": "2024-03-22",
@@ -286354,13 +286354,6 @@
           "c": 778.57
         },
         {
-          "t": "2024-12-17",
-          "o": 767.46,
-          "h": 777.46,
-          "l": 762.1,
-          "c": 768.21
-        },
-        {
           "t": "2024-12-18",
           "o": 764.64,
           "h": 768.58,
@@ -286399,7 +286392,7 @@
           "t": "2024-12-26",
           "o": 783.5,
           "h": 793.16,
-          "l": 780.92,
+          "l": 780.91,
           "c": 783.52
         },
         {
@@ -286698,7 +286691,7 @@
         },
         {
           "t": "2025-03-03",
-          "o": 902.14,
+          "o": 902.15,
           "h": 924.71,
           "l": 899.38,
           "c": 918.87
@@ -286896,7 +286889,7 @@
           "t": "2025-04-10",
           "o": 730.27,
           "h": 733.29,
-          "l": 683.7,
+          "l": 683.69,
           "c": 712.49
         },
         {
@@ -287035,7 +287028,7 @@
         {
           "t": "2025-05-09",
           "o": 743.23,
-          "h": 753.12,
+          "h": 753.11,
           "l": 724.44,
           "c": 726.0
         },
@@ -287112,7 +287105,7 @@
         {
           "t": "2025-05-27",
           "o": 710.11,
-          "h": 724.26,
+          "h": 724.25,
           "l": 707.44,
           "c": 718.22
         },
@@ -287393,7 +287386,7 @@
           "t": "2025-07-24",
           "o": 793.63,
           "h": 802.32,
-          "l": 789.96,
+          "l": 789.95,
           "c": 797.66
         },
         {
@@ -287811,7 +287804,7 @@
         },
         {
           "t": "2025-10-17",
-          "o": 783.06,
+          "o": 783.07,
           "h": 798.43,
           "l": 777.99,
           "c": 796.83
@@ -287968,7 +287961,7 @@
           "o": 1007.91,
           "h": 1034.46,
           "l": 1007.91,
-          "c": 1023.86
+          "c": 1023.85
         },
         {
           "t": "2025-11-19",
@@ -287987,7 +287980,7 @@
         {
           "t": "2025-11-21",
           "o": 1034.74,
-          "h": 1060.24,
+          "h": 1060.23,
           "l": 1031.76,
           "c": 1053.33
         },
@@ -289880,10 +289873,17 @@
           "h": 1319.55,
           "l": 1294.03,
           "c": 1314.47
+        },
+        {
+          "t": "2026-12-22",
+          "o": 1332.82,
+          "h": 1346.5,
+          "l": 1312.43,
+          "c": 1322.28
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.10% on the session. Trading mid-range (74% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.40% on the session. Trading mid-range (76% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "ABBV",
@@ -289891,16 +289891,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 287.33,
-      "day_change_pct": -0.34,
+      "price": 288.58,
+      "day_change_pct": 0.1,
       "52w_high": 302.98,
       "52w_low": 188.25,
-      "52w_range_position_pct": 86.4,
+      "52w_range_position_pct": 87.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 247.94
-        },
         {
           "t": "2026-08-17",
           "c": 248.8
@@ -290256,6 +290252,10 @@
         {
           "t": "2026-12-21",
           "c": 287.33
+        },
+        {
+          "t": "2026-12-22",
+          "c": 288.58
         }
       ],
       "ohlc": [
@@ -291350,13 +291350,6 @@
           "h": 167.11,
           "l": 161.35,
           "c": 162.65
-        },
-        {
-          "t": "2024-12-17",
-          "o": 160.03,
-          "h": 165.58,
-          "l": 159.68,
-          "c": 164.53
         },
         {
           "t": "2024-12-18",
@@ -293308,7 +293301,7 @@
           "t": "2026-01-30",
           "o": 215.82,
           "h": 219.26,
-          "l": 214.9,
+          "l": 214.89,
           "c": 218.27
         },
         {
@@ -294878,10 +294871,17 @@
           "h": 288.33,
           "l": 283.44,
           "c": 287.33
+        },
+        {
+          "t": "2026-12-22",
+          "o": 290.99,
+          "h": 293.98,
+          "l": 287.92,
+          "c": 288.58
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.34% on the session. Trading mid-range (86% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Flat 0.10% on the session. Trading mid-range (87% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "MRK",
@@ -294889,16 +294889,12 @@
       "category": "health",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 136.08,
-      "day_change_pct": -0.45,
+      "price": 136.95,
+      "day_change_pct": 0.18,
       "52w_high": 155.01,
-      "52w_low": 97.46,
-      "52w_range_position_pct": 67.1,
+      "52w_low": 97.75,
+      "52w_range_position_pct": 68.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 134.19
-        },
         {
           "t": "2026-08-17",
           "c": 134.32
@@ -295254,6 +295250,10 @@
         {
           "t": "2026-12-21",
           "c": 136.08
+        },
+        {
+          "t": "2026-12-22",
+          "c": 136.95
         }
       ],
       "ohlc": [
@@ -296350,13 +296350,6 @@
           "c": 94.95
         },
         {
-          "t": "2024-12-17",
-          "o": 93.74,
-          "h": 94.58,
-          "l": 93.23,
-          "c": 93.89
-        },
-        {
           "t": "2024-12-18",
           "o": 94.01,
           "h": 95.24,
@@ -296506,7 +296499,7 @@
         {
           "t": "2025-01-22",
           "o": 90.04,
-          "h": 91.01,
+          "h": 91.02,
           "l": 89.28,
           "c": 89.78
         },
@@ -296730,7 +296723,7 @@
         {
           "t": "2025-03-10",
           "o": 88.85,
-          "h": 91.01,
+          "h": 91.02,
           "l": 88.85,
           "c": 89.35
         },
@@ -298367,7 +298360,7 @@
         },
         {
           "t": "2026-02-12",
-          "o": 115.86,
+          "o": 115.87,
           "h": 118.4,
           "l": 115.0,
           "c": 116.09
@@ -299876,10 +299869,17 @@
           "h": 136.68,
           "l": 134.77,
           "c": 136.08
+        },
+        {
+          "t": "2026-12-22",
+          "o": 137.48,
+          "h": 138.47,
+          "l": 136.62,
+          "c": 136.95
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.45% on the session. Trading mid-range (67% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 0.18% on the session. Trading mid-range (68% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "ADM",
@@ -299887,16 +299887,12 @@
       "category": "ag",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 61.19,
-      "day_change_pct": -0.52,
+      "price": 61.88,
+      "day_change_pct": 1.14,
       "52w_high": 88.09,
       "52w_low": 55.63,
-      "52w_range_position_pct": 17.1,
+      "52w_range_position_pct": 19.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 79.34
-        },
         {
           "t": "2026-08-17",
           "c": 80.17
@@ -300252,6 +300248,10 @@
         {
           "t": "2026-12-21",
           "c": 61.19
+        },
+        {
+          "t": "2026-12-22",
+          "c": 61.88
         }
       ],
       "ohlc": [
@@ -300372,7 +300372,7 @@
           "o": 84.41,
           "h": 85.05,
           "l": 81.8,
-          "c": 84.42
+          "c": 84.41
         },
         {
           "t": "2022-04-22",
@@ -301348,13 +301348,6 @@
           "c": 49.04
         },
         {
-          "t": "2024-12-17",
-          "o": 48.24,
-          "h": 48.79,
-          "l": 47.96,
-          "c": 48.19
-        },
-        {
           "t": "2024-12-18",
           "o": 47.83,
           "h": 48.24,
@@ -302149,7 +302142,7 @@
           "t": "2025-06-04",
           "o": 45.11,
           "h": 45.39,
-          "l": 44.79,
+          "l": 44.8,
           "c": 45.17
         },
         {
@@ -304874,10 +304867,17 @@
           "h": 61.69,
           "l": 60.58,
           "c": 61.19
+        },
+        {
+          "t": "2026-12-22",
+          "o": 61.61,
+          "h": 62.01,
+          "l": 61.3,
+          "c": 61.88
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.52% on the session. Trading mid-range (17% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.14% on the session. Trading mid-range (19% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "CORN",
@@ -304885,16 +304885,12 @@
       "category": "ag",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 17.09,
-      "day_change_pct": 1.54,
+      "price": 16.95,
+      "day_change_pct": -0.85,
       "52w_high": 20.43,
       "52w_low": 16.37,
-      "52w_range_position_pct": 17.7,
+      "52w_range_position_pct": 14.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 18.26
-        },
         {
           "t": "2026-08-17",
           "c": 18.46
@@ -305250,6 +305246,10 @@
         {
           "t": "2026-12-21",
           "c": 17.09
+        },
+        {
+          "t": "2026-12-22",
+          "c": 16.95
         }
       ],
       "ohlc": [
@@ -306344,13 +306344,6 @@
           "h": 18.58,
           "l": 18.11,
           "c": 18.26
-        },
-        {
-          "t": "2024-12-17",
-          "o": 18.26,
-          "h": 18.31,
-          "l": 18.18,
-          "c": 18.28
         },
         {
           "t": "2024-12-18",
@@ -309872,10 +309865,17 @@
           "h": 17.16,
           "l": 17.04,
           "c": 17.09
+        },
+        {
+          "t": "2026-12-22",
+          "o": 17.0,
+          "h": 17.01,
+          "l": 16.83,
+          "c": 16.95
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 1.54% on the session. Trading mid-range (18% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.85% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "WEAT",
@@ -309883,16 +309883,12 @@
       "category": "ag",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 20.35,
-      "day_change_pct": 0.99,
+      "price": 20.06,
+      "day_change_pct": -1.47,
       "52w_high": 28.41,
       "52w_low": 19.73,
-      "52w_range_position_pct": 7.1,
+      "52w_range_position_pct": 3.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 24.97
-        },
         {
           "t": "2026-08-17",
           "c": 25.0
@@ -310248,6 +310244,10 @@
         {
           "t": "2026-12-21",
           "c": 20.35
+        },
+        {
+          "t": "2026-12-22",
+          "c": 20.06
         }
       ],
       "ohlc": [
@@ -311342,13 +311342,6 @@
           "h": 24.8,
           "l": 24.05,
           "c": 24.1
-        },
-        {
-          "t": "2024-12-17",
-          "o": 24.05,
-          "h": 24.05,
-          "l": 23.75,
-          "c": 23.75
         },
         {
           "t": "2024-12-18",
@@ -314870,10 +314863,17 @@
           "h": 20.46,
           "l": 20.22,
           "c": 20.35
+        },
+        {
+          "t": "2026-12-22",
+          "o": 20.36,
+          "h": 20.38,
+          "l": 19.98,
+          "c": 20.06
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.99% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 1.47% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "SOYB",
@@ -314881,16 +314881,12 @@
       "category": "ag",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 27.15,
-      "day_change_pct": 1.76,
+      "price": 26.6,
+      "day_change_pct": -1.92,
       "52w_high": 28.19,
       "52w_low": 21.69,
-      "52w_range_position_pct": 84.0,
+      "52w_range_position_pct": 75.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 25.37
-        },
         {
           "t": "2026-08-17",
           "c": 25.8
@@ -315246,6 +315242,10 @@
         {
           "t": "2026-12-21",
           "c": 27.15
+        },
+        {
+          "t": "2026-12-22",
+          "c": 26.6
         }
       ],
       "ohlc": [
@@ -316340,13 +316340,6 @@
           "h": 21.33,
           "l": 21.02,
           "c": 21.09
-        },
-        {
-          "t": "2024-12-17",
-          "o": 20.83,
-          "h": 20.83,
-          "l": 20.61,
-          "c": 20.74
         },
         {
           "t": "2024-12-18",
@@ -319868,10 +319861,17 @@
           "h": 27.18,
           "l": 27.03,
           "c": 27.15
+        },
+        {
+          "t": "2026-12-22",
+          "o": 27.03,
+          "h": 26.9,
+          "l": 26.56,
+          "c": 26.6
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 1.76% on the session. Trading mid-range (84% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 1.92% on the session. Trading mid-range (76% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "GLD",
@@ -319879,16 +319879,12 @@
       "category": "macro",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 331.29,
-      "day_change_pct": 0.06,
+      "price": 329.2,
+      "day_change_pct": -0.81,
       "52w_high": 509.7,
       "52w_low": 313.96,
-      "52w_range_position_pct": 8.9,
+      "52w_range_position_pct": 7.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 401.48
-        },
         {
           "t": "2026-08-17",
           "c": 405.49
@@ -320244,6 +320240,10 @@
         {
           "t": "2026-12-21",
           "c": 331.29
+        },
+        {
+          "t": "2026-12-22",
+          "c": 329.2
         }
       ],
       "ohlc": [
@@ -321338,13 +321338,6 @@
           "h": 251.26,
           "l": 244.27,
           "c": 244.29
-        },
-        {
-          "t": "2024-12-17",
-          "o": 243.8,
-          "h": 244.55,
-          "l": 243.23,
-          "c": 243.94
         },
         {
           "t": "2024-12-18",
@@ -324866,10 +324859,17 @@
           "h": 332.97,
           "l": 330.8,
           "c": 331.29
+        },
+        {
+          "t": "2026-12-22",
+          "o": 329.2,
+          "h": 331.67,
+          "l": 328.35,
+          "c": 329.2
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.06% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 0.81% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "UUP",
@@ -324877,16 +324877,12 @@
       "category": "macro",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 29.69,
-      "day_change_pct": -2.15,
+      "price": 29.68,
+      "day_change_pct": -0.9,
       "52w_high": 30.53,
       "52w_low": 26.4,
-      "52w_range_position_pct": 79.7,
+      "52w_range_position_pct": 79.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 28.11
-        },
         {
           "t": "2026-08-17",
           "c": 28.1
@@ -325242,6 +325238,10 @@
         {
           "t": "2026-12-21",
           "c": 29.69
+        },
+        {
+          "t": "2026-12-22",
+          "c": 29.68
         }
       ],
       "ohlc": [
@@ -326336,13 +326336,6 @@
           "h": 28.01,
           "l": 27.65,
           "c": 28.0
-        },
-        {
-          "t": "2024-12-17",
-          "o": 27.97,
-          "h": 28.0,
-          "l": 27.93,
-          "c": 27.98
         },
         {
           "t": "2024-12-18",
@@ -329864,10 +329857,17 @@
           "h": 29.7,
           "l": 29.64,
           "c": 29.69
+        },
+        {
+          "t": "2026-12-22",
+          "o": 29.69,
+          "h": 29.7,
+          "l": 29.64,
+          "c": 29.68
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 2.15% on the session. Trading mid-range (80% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.90% on the session. Trading mid-range (80% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "TLT",
@@ -329875,16 +329875,12 @@
       "category": "macro",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 79.98,
-      "day_change_pct": 0.02,
+      "price": 79.93,
+      "day_change_pct": -0.08,
       "52w_high": 87.06,
       "52w_low": 75.5,
-      "52w_range_position_pct": 38.8,
+      "52w_range_position_pct": 38.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 80.41
-        },
         {
           "t": "2026-08-17",
           "c": 79.73
@@ -330240,6 +330236,10 @@
         {
           "t": "2026-12-21",
           "c": 79.98
+        },
+        {
+          "t": "2026-12-22",
+          "c": 79.93
         }
       ],
       "ohlc": [
@@ -330331,7 +330331,7 @@
           "t": "2022-03-18",
           "o": 110.28,
           "h": 110.98,
-          "l": 108.3,
+          "l": 108.31,
           "c": 110.9
         },
         {
@@ -330478,7 +330478,7 @@
           "t": "2022-08-12",
           "o": 98.63,
           "h": 99.7,
-          "l": 95.65,
+          "l": 95.66,
           "c": 96.88
         },
         {
@@ -330939,7 +330939,7 @@
         {
           "t": "2023-11-17",
           "o": 76.08,
-          "h": 78.88,
+          "h": 78.87,
           "l": 75.8,
           "c": 78.53
         },
@@ -331317,7 +331317,7 @@
         {
           "t": "2024-11-29",
           "o": 83.64,
-          "h": 85.26,
+          "h": 85.27,
           "l": 83.29,
           "c": 85.25
         },
@@ -331334,13 +331334,6 @@
           "h": 85.61,
           "l": 82.0,
           "c": 82.07
-        },
-        {
-          "t": "2024-12-17",
-          "o": 82.4,
-          "h": 82.83,
-          "l": 82.35,
-          "c": 82.51
         },
         {
           "t": "2024-12-18",
@@ -332662,7 +332655,7 @@
           "t": "2025-09-22",
           "o": 83.56,
           "h": 83.64,
-          "l": 83.29,
+          "l": 83.3,
           "c": 83.45
         },
         {
@@ -333108,7 +333101,7 @@
         },
         {
           "t": "2025-12-22",
-          "o": 83.45,
+          "o": 83.44,
           "h": 83.48,
           "l": 83.28,
           "c": 83.39
@@ -333419,7 +333412,7 @@
           "o": 86.29,
           "h": 86.54,
           "l": 86.28,
-          "c": 86.49
+          "c": 86.5
         },
         {
           "t": "2026-02-27",
@@ -334593,13 +334586,13 @@
         {
           "t": "2026-10-27",
           "o": 80.66,
-          "h": 80.73,
+          "h": 80.74,
           "l": 80.48,
           "c": 80.64
         },
         {
           "t": "2026-10-28",
-          "o": 80.73,
+          "o": 80.74,
           "h": 80.76,
           "l": 79.75,
           "c": 80.0
@@ -334862,10 +334855,17 @@
           "h": 80.09,
           "l": 79.81,
           "c": 79.98
+        },
+        {
+          "t": "2026-12-22",
+          "o": 79.97,
+          "h": 80.1,
+          "l": 79.79,
+          "c": 79.93
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.02% on the session. Trading mid-range (39% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Flat 0.08% on the session. Trading mid-range (38% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "SLV",
@@ -334873,16 +334873,12 @@
       "category": "macro",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 37.9,
-      "day_change_pct": -0.21,
+      "price": 37.3,
+      "day_change_pct": -2.11,
       "52w_high": 109.83,
       "52w_low": 34.48,
-      "52w_range_position_pct": 4.5,
+      "52w_range_position_pct": 3.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 58.48
-        },
         {
           "t": "2026-08-17",
           "c": 59.57
@@ -335238,6 +335234,10 @@
         {
           "t": "2026-12-21",
           "c": 37.9
+        },
+        {
+          "t": "2026-12-22",
+          "c": 37.3
         }
       ],
       "ohlc": [
@@ -336332,13 +336332,6 @@
           "h": 29.43,
           "l": 27.59,
           "c": 27.75
-        },
-        {
-          "t": "2024-12-17",
-          "o": 27.71,
-          "h": 27.84,
-          "l": 27.47,
-          "c": 27.81
         },
         {
           "t": "2024-12-18",
@@ -339860,10 +339853,17 @@
           "h": 38.2,
           "l": 37.81,
           "c": 37.9
+        },
+        {
+          "t": "2026-12-22",
+          "o": 37.13,
+          "h": 37.64,
+          "l": 37.01,
+          "c": 37.3
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.21% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 2.11% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "USO",
@@ -339871,16 +339871,12 @@
       "category": "macro",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 137.94,
-      "day_change_pct": -0.01,
+      "price": 142.03,
+      "day_change_pct": 2.77,
       "52w_high": 171.82,
       "52w_low": 67.35,
-      "52w_range_position_pct": 67.6,
+      "52w_range_position_pct": 71.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 126.6
-        },
         {
           "t": "2026-08-17",
           "c": 130.29
@@ -340236,6 +340232,10 @@
         {
           "t": "2026-12-21",
           "c": 137.94
+        },
+        {
+          "t": "2026-12-22",
+          "c": 142.03
         }
       ],
       "ohlc": [
@@ -341330,13 +341330,6 @@
           "h": 74.5,
           "l": 71.16,
           "c": 74.21
-        },
-        {
-          "t": "2024-12-17",
-          "o": 72.96,
-          "h": 73.35,
-          "l": 72.31,
-          "c": 73.3
         },
         {
           "t": "2024-12-18",
@@ -344858,10 +344851,17 @@
           "h": 138.4,
           "l": 136.64,
           "c": 137.94
+        },
+        {
+          "t": "2026-12-22",
+          "o": 142.13,
+          "h": 143.04,
+          "l": 141.43,
+          "c": 142.03
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.01% on the session. Trading mid-range (68% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 2.77% on the session. Trading mid-range (72% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "OKLO",
@@ -344869,16 +344869,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 21.88,
-      "day_change_pct": -0.0,
+      "price": 20.57,
+      "day_change_pct": -6.67,
       "52w_high": 115.72,
       "52w_low": 17.28,
-      "52w_range_position_pct": 4.7,
+      "52w_range_position_pct": 3.3,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 44.38
-        },
         {
           "t": "2026-08-17",
           "c": 43.88
@@ -345234,6 +345230,10 @@
         {
           "t": "2026-12-21",
           "c": 21.88
+        },
+        {
+          "t": "2026-12-22",
+          "c": 20.57
         }
       ],
       "ohlc": [
@@ -346328,13 +346328,6 @@
           "h": 22.65,
           "l": 17.9,
           "c": 18.53
-        },
-        {
-          "t": "2024-12-17",
-          "o": 18.03,
-          "h": 19.28,
-          "l": 17.21,
-          "c": 19.1
         },
         {
           "t": "2024-12-18",
@@ -349856,10 +349849,17 @@
           "h": 24.3,
           "l": 21.61,
           "c": 21.88
+        },
+        {
+          "t": "2026-12-22",
+          "o": 21.12,
+          "h": 21.68,
+          "l": 20.25,
+          "c": 20.57
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.00% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 6.67% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "SMR",
@@ -349867,16 +349867,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 3.01,
-      "day_change_pct": 0.28,
+      "price": 2.84,
+      "day_change_pct": -6.41,
       "52w_high": 22.29,
       "52w_low": 2.56,
-      "52w_range_position_pct": 2.3,
+      "52w_range_position_pct": 1.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 9.39
-        },
         {
           "t": "2026-08-17",
           "c": 9.19
@@ -350232,6 +350228,10 @@
         {
           "t": "2026-12-21",
           "c": 3.01
+        },
+        {
+          "t": "2026-12-22",
+          "c": 2.84
         }
       ],
       "ohlc": [
@@ -351256,13 +351256,6 @@
           "h": 26.75,
           "l": 20.4,
           "c": 21.13
-        },
-        {
-          "t": "2024-12-17",
-          "o": 21.49,
-          "h": 22.83,
-          "l": 20.32,
-          "c": 21.71
         },
         {
           "t": "2024-12-18",
@@ -354784,10 +354777,17 @@
           "h": 3.47,
           "l": 2.96,
           "c": 3.01
+        },
+        {
+          "t": "2026-12-22",
+          "o": 2.91,
+          "h": 2.96,
+          "l": 2.75,
+          "c": 2.84
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.28% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 6.41% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "NNE",
@@ -354795,16 +354795,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 7.79,
-      "day_change_pct": -0.64,
+      "price": 7.3,
+      "day_change_pct": -6.77,
       "52w_high": 38.5,
       "52w_low": 6.31,
-      "52w_range_position_pct": 4.6,
+      "52w_range_position_pct": 3.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 19.66
-        },
         {
           "t": "2026-08-17",
           "c": 19.59
@@ -355160,6 +355156,10 @@
         {
           "t": "2026-12-21",
           "c": 7.79
+        },
+        {
+          "t": "2026-12-22",
+          "c": 7.3
         }
       ],
       "ohlc": [
@@ -355386,13 +355386,6 @@
           "h": 27.19,
           "l": 22.02,
           "c": 24.94
-        },
-        {
-          "t": "2024-12-17",
-          "o": 26.39,
-          "h": 27.17,
-          "l": 24.5,
-          "c": 25.75
         },
         {
           "t": "2024-12-18",
@@ -358914,10 +358907,17 @@
           "h": 8.93,
           "l": 7.76,
           "c": 7.79
+        },
+        {
+          "t": "2026-12-22",
+          "o": 7.61,
+          "h": 7.75,
+          "l": 7.1,
+          "c": 7.3
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.64% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 6.77% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "LEU",
@@ -358925,16 +358925,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 79.84,
-      "day_change_pct": 0.73,
+      "price": 78.36,
+      "day_change_pct": -2.05,
       "52w_high": 345.6,
       "52w_low": 66.59,
-      "52w_range_position_pct": 4.7,
+      "52w_range_position_pct": 4.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 190.15
-        },
         {
           "t": "2026-08-17",
           "c": 184.12
@@ -359290,6 +359286,10 @@
         {
           "t": "2026-12-21",
           "c": 79.84
+        },
+        {
+          "t": "2026-12-22",
+          "c": 78.36
         }
       ],
       "ohlc": [
@@ -360384,13 +360384,6 @@
           "h": 79.34,
           "l": 70.7,
           "c": 72.42
-        },
-        {
-          "t": "2024-12-17",
-          "o": 76.74,
-          "h": 76.74,
-          "l": 68.8,
-          "c": 71.9
         },
         {
           "t": "2024-12-18",
@@ -363912,10 +363905,17 @@
           "h": 85.4,
           "l": 79.2,
           "c": 79.84
+        },
+        {
+          "t": "2026-12-22",
+          "o": 77.08,
+          "h": 82.48,
+          "l": 76.88,
+          "c": 78.36
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.73% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 2.05% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "LTBR",
@@ -363923,16 +363923,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 3.64,
-      "day_change_pct": -0.04,
+      "price": 3.4,
+      "day_change_pct": -7.79,
       "52w_high": 18.91,
       "52w_low": 2.86,
-      "52w_range_position_pct": 4.9,
+      "52w_range_position_pct": 3.4,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 8.45
-        },
         {
           "t": "2026-08-17",
           "c": 8.15
@@ -364288,6 +364284,10 @@
         {
           "t": "2026-12-21",
           "c": 3.64
+        },
+        {
+          "t": "2026-12-22",
+          "c": 3.4
         }
       ],
       "ohlc": [
@@ -365381,13 +365381,6 @@
           "o": 5.94,
           "h": 6.19,
           "l": 4.71,
-          "c": 4.76
-        },
-        {
-          "t": "2024-12-17",
-          "o": 4.72,
-          "h": 4.8,
-          "l": 4.43,
           "c": 4.76
         },
         {
@@ -368910,10 +368903,17 @@
           "h": 4.0,
           "l": 3.57,
           "c": 3.64
+        },
+        {
+          "t": "2026-12-22",
+          "o": 3.57,
+          "h": 3.61,
+          "l": 3.31,
+          "c": 3.4
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.04% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 7.79% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "CCJ",
@@ -368921,16 +368921,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 67.38,
-      "day_change_pct": 0.57,
+      "price": 67.18,
+      "day_change_pct": 0.28,
       "52w_high": 134.88,
       "52w_low": 56.6,
-      "52w_range_position_pct": 13.8,
+      "52w_range_position_pct": 13.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 97.48
-        },
         {
           "t": "2026-08-17",
           "c": 98.32
@@ -369286,6 +369282,10 @@
         {
           "t": "2026-12-21",
           "c": 67.38
+        },
+        {
+          "t": "2026-12-22",
+          "c": 67.18
         }
       ],
       "ohlc": [
@@ -370380,13 +370380,6 @@
           "h": 61.62,
           "l": 54.01,
           "c": 54.04
-        },
-        {
-          "t": "2024-12-17",
-          "o": 52.91,
-          "h": 53.43,
-          "l": 52.11,
-          "c": 53.18
         },
         {
           "t": "2024-12-18",
@@ -373908,10 +373901,17 @@
           "h": 69.78,
           "l": 67.18,
           "c": 67.38
+        },
+        {
+          "t": "2026-12-22",
+          "o": 66.11,
+          "h": 68.12,
+          "l": 65.91,
+          "c": 67.18
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.57% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Up 0.28% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "CEG",
@@ -373919,16 +373919,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 280.73,
-      "day_change_pct": -0.33,
+      "price": 278.55,
+      "day_change_pct": -0.61,
       "52w_high": 376.25,
       "52w_low": 225.43,
-      "52w_range_position_pct": 36.7,
+      "52w_range_position_pct": 35.2,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 281.64
-        },
         {
           "t": "2026-08-17",
           "c": 277.35
@@ -374284,6 +374280,10 @@
         {
           "t": "2026-12-21",
           "c": 280.73
+        },
+        {
+          "t": "2026-12-22",
+          "c": 278.55
         }
       ],
       "ohlc": [
@@ -375159,7 +375159,7 @@
           "t": "2024-06-07",
           "o": 212.3,
           "h": 213.97,
-          "l": 193.3,
+          "l": 193.29,
           "c": 195.06
         },
         {
@@ -375350,13 +375350,6 @@
           "h": 251.09,
           "l": 228.06,
           "c": 236.33
-        },
-        {
-          "t": "2024-12-17",
-          "o": 234.93,
-          "h": 235.35,
-          "l": 226.23,
-          "c": 231.55
         },
         {
           "t": "2024-12-18",
@@ -376014,7 +376007,7 @@
           "o": 256.34,
           "h": 277.2,
           "l": 253.66,
-          "c": 271.18
+          "c": 271.19
         },
         {
           "t": "2025-05-07",
@@ -378878,10 +378871,17 @@
           "h": 283.33,
           "l": 277.1,
           "c": 280.73
+        },
+        {
+          "t": "2026-12-22",
+          "o": 278.29,
+          "h": 281.86,
+          "l": 277.0,
+          "c": 278.55
         }
       ],
       "long_history": [],
-      "addie_commentary": "Down 0.33% on the session. Trading mid-range (37% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.61% on the session. Trading mid-range (35% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "BWXT",
@@ -378889,16 +378889,12 @@
       "category": "nuclear",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 138.12,
-      "day_change_pct": 1.44,
+      "price": 138.46,
+      "day_change_pct": 1.68,
       "52w_high": 240.56,
       "52w_low": 108.17,
-      "52w_range_position_pct": 22.6,
+      "52w_range_position_pct": 22.9,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 172.55
-        },
         {
           "t": "2026-08-17",
           "c": 170.88
@@ -379254,6 +379250,10 @@
         {
           "t": "2026-12-21",
           "c": 138.12
+        },
+        {
+          "t": "2026-12-22",
+          "c": 138.46
         }
       ],
       "ohlc": [
@@ -380350,13 +380350,6 @@
           "c": 119.19
         },
         {
-          "t": "2024-12-17",
-          "o": 118.9,
-          "h": 119.22,
-          "l": 115.48,
-          "c": 116.39
-        },
-        {
           "t": "2024-12-18",
           "o": 116.62,
           "h": 117.42,
@@ -381156,7 +381149,7 @@
         },
         {
           "t": "2025-06-05",
-          "o": 127.98,
+          "o": 127.99,
           "h": 128.18,
           "l": 126.31,
           "c": 127.73
@@ -383876,10 +383869,17 @@
           "h": 140.78,
           "l": 136.8,
           "c": 138.12
+        },
+        {
+          "t": "2026-12-22",
+          "o": 136.47,
+          "h": 138.47,
+          "l": 136.05,
+          "c": 138.46
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 1.44% on the session. Trading mid-range (23% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Up 1.68% on the session. Trading mid-range (23% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "PWR",
@@ -383887,16 +383887,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 662.64,
-      "day_change_pct": 0.1,
+      "price": 654.59,
+      "day_change_pct": -1.12,
       "52w_high": 788.49,
       "52w_low": 408.15,
-      "52w_range_position_pct": 66.9,
+      "52w_range_position_pct": 64.8,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 685.66
-        },
         {
           "t": "2026-08-17",
           "c": 722.19
@@ -384252,6 +384248,10 @@
         {
           "t": "2026-12-21",
           "c": 662.64
+        },
+        {
+          "t": "2026-12-22",
+          "c": 654.59
         }
       ],
       "ohlc": [
@@ -384833,7 +384833,7 @@
           "t": "2023-07-21",
           "o": 195.6,
           "h": 202.7,
-          "l": 194.71,
+          "l": 194.72,
           "c": 200.72
         },
         {
@@ -384987,7 +384987,7 @@
           "t": "2023-12-22",
           "o": 214.43,
           "h": 218.43,
-          "l": 210.23,
+          "l": 210.22,
           "c": 213.31
         },
         {
@@ -385343,16 +385343,9 @@
         {
           "t": "2024-12-13",
           "o": 333.27,
-          "h": 340.33,
+          "h": 340.32,
           "l": 316.4,
           "c": 336.93
-        },
-        {
-          "t": "2024-12-17",
-          "o": 339.33,
-          "h": 340.99,
-          "l": 332.31,
-          "c": 335.76
         },
         {
           "t": "2024-12-18",
@@ -385371,7 +385364,7 @@
         {
           "t": "2024-12-20",
           "o": 318.95,
-          "h": 330.27,
+          "h": 330.26,
           "l": 318.69,
           "c": 327.76
         },
@@ -385771,7 +385764,7 @@
           "t": "2025-03-18",
           "o": 263.23,
           "h": 266.42,
-          "l": 261.06,
+          "l": 261.07,
           "c": 262.92
         },
         {
@@ -388874,10 +388867,17 @@
           "h": 670.05,
           "l": 653.11,
           "c": 662.64
+        },
+        {
+          "t": "2026-12-22",
+          "o": 644.85,
+          "h": 660.0,
+          "l": 645.01,
+          "c": 654.59
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.10% on the session. Trading mid-range (67% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 1.12% on the session. Trading mid-range (65% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "VIVO",
@@ -388885,16 +388885,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 1.63,
-      "day_change_pct": 8.67,
+      "price": 1.54,
+      "day_change_pct": -5.21,
       "52w_high": 6.86,
       "52w_low": 1.2,
-      "52w_range_position_pct": 7.6,
+      "52w_range_position_pct": 6.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 4.87
-        },
         {
           "t": "2026-08-17",
           "c": 4.9
@@ -389250,6 +389246,10 @@
         {
           "t": "2026-12-21",
           "c": 1.63
+        },
+        {
+          "t": "2026-12-22",
+          "c": 1.54
         }
       ],
       "ohlc": [
@@ -390344,13 +390344,6 @@
           "h": 1.47,
           "l": 1.09,
           "c": 1.25
-        },
-        {
-          "t": "2024-12-17",
-          "o": 1.22,
-          "h": 1.22,
-          "l": 1.13,
-          "c": 1.2
         },
         {
           "t": "2024-12-18",
@@ -393872,10 +393865,17 @@
           "h": 1.69,
           "l": 1.6,
           "c": 1.63
+        },
+        {
+          "t": "2026-12-22",
+          "o": 1.6,
+          "h": 1.62,
+          "l": 1.51,
+          "c": 1.54
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 8.67% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 5.21% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "BE",
@@ -393883,16 +393883,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 210.72,
-      "day_change_pct": 0.8,
+      "price": 204.68,
+      "day_change_pct": -2.99,
       "52w_high": 351.28,
-      "52w_low": 81.3,
-      "52w_range_position_pct": 47.9,
+      "52w_low": 84.14,
+      "52w_range_position_pct": 45.1,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 229.94
-        },
         {
           "t": "2026-08-17",
           "c": 232.16
@@ -394248,6 +394244,10 @@
         {
           "t": "2026-12-21",
           "c": 210.72
+        },
+        {
+          "t": "2026-12-22",
+          "c": 204.68
         }
       ],
       "ohlc": [
@@ -395342,13 +395342,6 @@
           "h": 28.49,
           "l": 22.73,
           "c": 25.59
-        },
-        {
-          "t": "2024-12-17",
-          "o": 26.0,
-          "h": 26.78,
-          "l": 24.51,
-          "c": 24.77
         },
         {
           "t": "2024-12-18",
@@ -398870,10 +398863,17 @@
           "h": 218.2,
           "l": 206.46,
           "c": 210.72
+        },
+        {
+          "t": "2026-12-22",
+          "o": 201.42,
+          "h": 205.03,
+          "l": 197.44,
+          "c": 204.68
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.80% on the session. Trading mid-range (48% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 2.99% on the session. Trading mid-range (45% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "DGXX",
@@ -398881,16 +398881,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 2.16,
-      "day_change_pct": 0.91,
+      "price": 2.09,
+      "day_change_pct": -3.82,
       "52w_high": 9.2,
       "52w_low": 1.66,
-      "52w_range_position_pct": 6.6,
+      "52w_range_position_pct": 5.7,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 3.97
-        },
         {
           "t": "2026-08-17",
           "c": 3.88
@@ -399246,6 +399242,10 @@
         {
           "t": "2026-12-21",
           "c": 2.16
+        },
+        {
+          "t": "2026-12-22",
+          "c": 2.09
         }
       ],
       "ohlc": [
@@ -400340,13 +400340,6 @@
           "h": 2.01,
           "l": 1.56,
           "c": 1.73
-        },
-        {
-          "t": "2024-12-17",
-          "o": 1.82,
-          "h": 1.89,
-          "l": 1.75,
-          "c": 1.83
         },
         {
           "t": "2024-12-18",
@@ -403868,10 +403861,17 @@
           "h": 2.4,
           "l": 2.11,
           "c": 2.16
+        },
+        {
+          "t": "2026-12-22",
+          "o": 2.06,
+          "h": 2.12,
+          "l": 2.01,
+          "c": 2.09
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.91% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "addie_commentary": "Down 3.82% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "VST",
@@ -403879,16 +403879,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 148.9,
-      "day_change_pct": 0.11,
+      "price": 147.73,
+      "day_change_pct": -0.65,
       "52w_high": 181.76,
       "52w_low": 110.89,
-      "52w_range_position_pct": 53.6,
+      "52w_range_position_pct": 52.0,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 147.89
-        },
         {
           "t": "2026-08-17",
           "c": 145.87
@@ -404244,6 +404240,10 @@
         {
           "t": "2026-12-21",
           "c": 148.9
+        },
+        {
+          "t": "2026-12-22",
+          "c": 147.73
         }
       ],
       "ohlc": [
@@ -405340,13 +405340,6 @@
           "c": 143.24
         },
         {
-          "t": "2024-12-17",
-          "o": 141.25,
-          "h": 141.73,
-          "l": 134.55,
-          "c": 138.17
-        },
-        {
           "t": "2024-12-18",
           "o": 139.64,
           "h": 139.64,
@@ -406254,7 +406247,7 @@
           "o": 190.69,
           "h": 196.84,
           "l": 187.82,
-          "c": 193.71
+          "c": 193.7
         },
         {
           "t": "2025-06-30",
@@ -407091,7 +407084,7 @@
         },
         {
           "t": "2025-12-17",
-          "o": 173.01,
+          "o": 173.0,
           "h": 174.13,
           "l": 157.78,
           "c": 159.05
@@ -408866,10 +408859,17 @@
           "h": 150.01,
           "l": 144.51,
           "c": 148.9
+        },
+        {
+          "t": "2026-12-22",
+          "o": 147.28,
+          "h": 148.66,
+          "l": 145.8,
+          "c": 147.73
         }
       ],
       "long_history": [],
-      "addie_commentary": "Flat 0.11% on the session. Trading mid-range (54% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 0.65% on the session. Trading mid-range (52% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
     },
     {
       "symbol": "VRT",
@@ -408877,16 +408877,12 @@
       "category": "power",
       "is_watchlist": false,
       "asset_class": "equity",
-      "price": 195.08,
-      "day_change_pct": 0.42,
+      "price": 181.68,
+      "day_change_pct": -7.65,
       "52w_high": 379.56,
-      "52w_low": 155.08,
-      "52w_range_position_pct": 17.8,
+      "52w_low": 158.58,
+      "52w_range_position_pct": 10.5,
       "history": [
-        {
-          "t": "2026-08-14",
-          "c": 293.61
-        },
         {
           "t": "2026-08-17",
           "c": 292.2
@@ -409242,6 +409238,10 @@
         {
           "t": "2026-12-21",
           "c": 195.08
+        },
+        {
+          "t": "2026-12-22",
+          "c": 181.68
         }
       ],
       "ohlc": [
@@ -410336,13 +410336,6 @@
           "h": 133.2,
           "l": 120.31,
           "c": 125.45
-        },
-        {
-          "t": "2024-12-17",
-          "o": 123.17,
-          "h": 124.05,
-          "l": 118.88,
-          "c": 120.37
         },
         {
           "t": "2024-12-18",
@@ -413864,10 +413857,17 @@
           "h": 198.78,
           "l": 192.0,
           "c": 195.08
+        },
+        {
+          "t": "2026-12-22",
+          "o": 184.64,
+          "h": 186.16,
+          "l": 179.55,
+          "c": 181.68
         }
       ],
       "long_history": [],
-      "addie_commentary": "Up 0.42% on the session. Trading mid-range (18% of the 52-week span) \u2014 no strong momentum or mean-reversion pull either way right now."
+      "addie_commentary": "Down 7.65% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "BTC",
@@ -413875,9 +413875,9 @@
       "category": "crypto",
       "is_watchlist": true,
       "asset_class": "crypto",
-      "price": 45495,
-      "day_change_pct": 0.92,
-      "market_cap_usd": 915389812303.874,
+      "price": 45151,
+      "day_change_pct": 0.76,
+      "market_cap_usd": 908628924794.286,
       "history": [],
       "ohlc": [
         {
@@ -414528,8 +414528,8 @@
       "long_history": [],
       "52w_high": 97735.0,
       "52w_low": 41034.0,
-      "52w_range_position_pct": 7.9,
-      "addie_commentary": "Up 0.92% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "52w_range_position_pct": 7.3,
+      "addie_commentary": "Up 0.76% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     },
     {
       "symbol": "ETH",
@@ -414537,9 +414537,9 @@
       "category": "crypto",
       "is_watchlist": true,
       "asset_class": "crypto",
-      "price": 1475.96,
-      "day_change_pct": -1.21,
-      "market_cap_usd": 180548187199.72113,
+      "price": 1471.45,
+      "day_change_pct": -0.42,
+      "market_cap_usd": 179997343741.7764,
       "history": [],
       "ohlc": [
         {
@@ -415190,8 +415190,8 @@
       "long_history": [],
       "52w_high": 3409.34,
       "52w_low": 1253.92,
-      "52w_range_position_pct": 10.3,
-      "addie_commentary": "Down 1.21% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
+      "52w_range_position_pct": 10.1,
+      "addie_commentary": "Down 0.42% on the session. Near its 52-week low \u2014 either a genuine deterioration or a contrarian setup; distinguishing the two needs more than price alone (this is a flag for deeper research, not a signal)."
     }
   ]
 }
